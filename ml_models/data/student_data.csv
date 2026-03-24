@@ -1,0 +1,501 @@
+student_id,name,email,branch,year,cgpa,skills,projects_count,internships_count,certifications,placement_status,readiness_score
+STU0001,Seth Wolfe,allenjohn@example.org,CSE,3,8.0,"['Python', 'Flask', 'Django']",1,0,4,Not Placed,44.99
+STU0002,Reginald Lee,daniel85@example.net,IT,3,7.36,"['Java', 'Python', 'JavaScript', 'C++', 'Data Structures', 'Flask']",3,0,4,Not Placed,62.95
+STU0003,Denise Mclean,fostermichael@example.org,CIVIL,4,8.15,"['Django', 'Data Structures', 'Flask', 'Docker', 'Git', 'Python']",1,2,2,Placed,77.09
+STU0004,Luis Smith,harveyrichard@example.org,MECH,4,9.02,"['Node.js', 'PyTorch', 'C++', 'Java']",2,0,4,Not Placed,60.34
+STU0005,Jessica Williams,malexander@example.com,MECH,4,7.27,"['Java', 'Data Structures', 'C++', 'Machine Learning', 'Node.js']",1,2,4,Placed,73.26
+STU0006,Daniel Howard,tracey35@example.com,ECE,3,7.27,"['JavaScript', 'Java', 'Django', 'Docker']",2,0,3,Not Placed,54.06
+STU0007,Kimberly Armstrong,delacruzbrandon@example.net,MECH,3,9.08,"['Data Structures', 'AWS', 'React', 'Algorithms', 'Deep Learning']",1,2,4,Placed,79.92
+STU0008,Melanie Smith,laurenhernandez@example.net,IT,3,8.27,"['Deep Learning', 'Django', 'React', 'Machine Learning']",2,1,2,Placed,70.07
+STU0009,Rebecca Knight,bentonjason@example.net,CSE,3,7.03,"['Django', 'Java', 'PyTorch']",2,1,4,Not Placed,66.12
+STU0010,Wendy Flores,zwells@example.org,MECH,3,8.04,"['Node.js', 'Algorithms', 'Docker', 'Data Structures', 'PyTorch']",2,0,1,Not Placed,57.77
+STU0011,Madison Howard,kelsey98@example.org,IT,4,7.04,"['Deep Learning', 'Flask', 'Git', 'Data Structures', 'TensorFlow', 'Node.js', 'React']",1,0,0,Not Placed,40.72
+STU0012,Rebecca Montgomery,uspencer@example.org,IT,3,7.03,"['C++', 'SQL', 'React']",3,1,3,Placed,76.14
+STU0013,David Morton,tanner22@example.com,CSE,4,7.74,"['Data Structures', 'Machine Learning', 'Flask', 'Algorithms', 'Git', 'Python']",3,2,2,Placed,94.97
+STU0014,Tami Bullock,nsimmons@example.com,MECH,3,5.59,"['TensorFlow', 'Git', 'React']",2,0,4,Not Placed,47.35
+STU0015,Frank Ramirez DDS,tonyacummings@example.net,ECE,3,5.78,"['TensorFlow', 'Machine Learning', 'Node.js']",1,1,4,Not Placed,48.1
+STU0016,Mr. Timothy Martin,ericawilkins@example.net,CSE,3,6.94,"['Algorithms', 'Python', 'C++', 'Data Structures', 'React']",2,0,4,Not Placed,56.35
+STU0017,Danny Powers,lfitzpatrick@example.net,ECE,4,6.49,"['JavaScript', 'Algorithms', 'Deep Learning']",3,0,4,Not Placed,57.95
+STU0018,Sarah Miller,tknapp@example.net,ECE,4,7.81,"['Flask', 'Machine Learning', 'Git', 'C++']",3,2,3,Placed,92.26
+STU0019,Jordan Webster,harrellrobert@example.com,MECH,3,6.59,"['Data Structures', 'Machine Learning', 'Deep Learning', 'Java', 'C++']",1,0,4,Not Placed,39.37
+STU0020,Linda Gonzalez,danderson@example.net,CSE,4,6.09,"['Django', 'Deep Learning', 'Python', 'Java', 'AWS', 'PyTorch', 'Algorithms']",1,0,0,Not Placed,36.92
+STU0021,Anthony Miller,alyssasullivan@example.net,CIVIL,3,8.97,"['Django', 'Flask', 'Algorithms', 'C++', 'Machine Learning', 'JavaScript', 'AWS']",3,2,3,Placed,96.43
+STU0022,David Wu,fsandoval@example.org,CIVIL,3,7.27,"['Node.js', 'C++', 'Machine Learning', 'PyTorch', 'Deep Learning', 'React']",2,1,0,Not Placed,66.6
+STU0023,Heidi Wallace,sue70@example.net,ECE,4,7.57,"['Docker', 'PyTorch', 'C++']",1,0,1,Not Placed,40.27
+STU0024,Lisa Griffin,wendybrown@example.com,CSE,3,6.08,"['React', 'Flask', 'Data Structures', 'C++', 'Git', 'Java']",2,2,4,Placed,81.3
+STU0025,Samantha Smith,uroberts@example.net,CIVIL,3,6.96,"['JavaScript', 'Django', 'React']",2,1,3,Not Placed,67.82
+STU0026,Mercedes Johnson,uchapman@example.org,CIVIL,4,7.61,"['React', 'Docker', 'Python']",2,1,3,Placed,71.44
+STU0027,Kelly Washington,john37@example.net,CSE,4,6.35,"['Algorithms', 'SQL', 'Node.js', 'Machine Learning', 'C++', 'Python', 'TensorFlow']",3,2,0,Placed,87.68
+STU0028,Jamie Lloyd,caitlin88@example.com,CSE,3,7.88,"['Algorithms', 'Machine Learning', 'React']",1,2,0,Placed,75.5
+STU0029,Jennifer Walton,emily79@example.com,IT,3,6.9,"['JavaScript', 'Django', 'Docker', 'Java', 'TensorFlow', 'C++', 'Git']",3,0,3,Not Placed,58.6
+STU0030,Elizabeth Case,plowery@example.com,CIVIL,3,7.21,"['Machine Learning', 'PyTorch', 'Flask', 'C++', 'Deep Learning', 'AWS', 'React']",1,1,2,Not Placed,53.83
+STU0031,Robert Meyer,lesliejohnson@example.org,IT,3,6.9,"['PyTorch', 'JavaScript', 'Python', 'Django', 'TensorFlow', 'Git']",1,0,4,Not Placed,40.59
+STU0032,Jonathan Summers,cwheeler@example.org,ECE,4,9.35,"['SQL', 'AWS', 'JavaScript', 'Data Structures', 'C++']",2,1,4,Placed,79.81
+STU0033,Daniel White,kirk02@example.net,MECH,3,7.49,"['Machine Learning', 'Python', 'TensorFlow', 'Data Structures', 'PyTorch']",1,0,0,Not Placed,42.35
+STU0034,Amber Mann,christopherbutler@example.com,MECH,4,6.44,"['SQL', 'Flask', 'TensorFlow', 'Algorithms', 'C++', 'AWS', 'React']",1,2,2,Not Placed,68.77
+STU0035,Stephen Nolan,davisyolanda@example.com,MECH,3,8.32,"['JavaScript', 'Git', 'Flask']",1,0,2,Not Placed,48.29
+STU0036,Charles King,holdencarlos@example.net,ECE,3,6.28,"['Data Structures', 'Git', 'Python', 'Java']",1,2,2,Placed,73.37
+STU0037,Joshua Hernandez,monica23@example.org,ECE,3,7.71,"['Deep Learning', 'SQL', 'Git', 'JavaScript', 'Python', 'Machine Learning', 'React']",1,1,0,Not Placed,60.55
+STU0038,Michele Romero DDS,christophertaylor@example.org,CIVIL,3,5.54,"['Deep Learning', 'Git', 'SQL', 'Data Structures', 'C++']",1,0,1,Not Placed,37.56
+STU0039,Joshua Murray,john92@example.com,CIVIL,3,6.17,"['Git', 'Django', 'Flask', 'JavaScript', 'Docker']",3,0,3,Not Placed,55.69
+STU0040,Barbara Owens,santiagomelissa@example.org,CSE,3,7.7,"['Node.js', 'Data Structures', 'AWS', 'SQL']",1,0,3,Not Placed,46.04
+STU0041,Carlos Davis,tatepatrick@example.net,IT,4,8.24,"['Flask', 'JavaScript', 'Deep Learning', 'React', 'PyTorch']",3,1,0,Placed,76.55
+STU0042,Cynthia Tyler,jacob63@example.org,IT,4,7.67,"['Flask', 'React', 'Deep Learning']",1,0,2,Not Placed,40.69
+STU0043,Tracy Kerr,jmccarthy@example.com,CSE,4,7.38,"['Git', 'Machine Learning', 'C++', 'Node.js', 'TensorFlow']",1,1,0,Not Placed,56.94
+STU0044,Adrian Abbott,gerald21@example.org,CSE,4,7.2,"['Deep Learning', 'Node.js', 'AWS', 'Machine Learning', 'Java', 'PyTorch', 'React']",3,1,4,Placed,72.65
+STU0045,Amy Thompson,hvillanueva@example.net,ECE,4,6.02,"['Git', 'PyTorch', 'Docker', 'AWS', 'SQL']",3,0,3,Not Placed,55.09
+STU0046,Brooke Butler,joshuaburch@example.com,CIVIL,4,6.78,"['TensorFlow', 'Docker', 'Python', 'SQL']",2,0,3,Not Placed,52.87
+STU0047,Lindsey Esparza,timothyrussell@example.org,CSE,4,7.04,"['Data Structures', 'Node.js', 'Algorithms', 'Docker', 'Deep Learning', 'AWS']",1,2,4,Placed,71.16
+STU0048,Joy Lopez,julia20@example.com,CSE,3,8.56,"['PyTorch', 'JavaScript', 'Django', 'Deep Learning', 'SQL', 'C++', 'Docker']",1,0,3,Not Placed,45.94
+STU0049,Robert Joyce,sanderscharles@example.com,CIVIL,4,7.84,"['JavaScript', 'Data Structures', 'Git', 'Machine Learning', 'PyTorch', 'TensorFlow', 'C++']",3,2,3,Placed,92.37
+STU0050,Nicole Jacobs,gardnermichael@example.com,ECE,4,5.74,"['SQL', 'Python', 'C++', 'Docker']",2,0,0,Not Placed,50.2
+STU0051,Kelly Cervantes,teresagomez@example.com,IT,4,7.82,"['Django', 'C++', 'Data Structures', 'JavaScript', 'Docker', 'Deep Learning', 'PyTorch']",3,2,3,Placed,91.01
+STU0052,Anthony Rich,joy10@example.com,ECE,4,7.11,"['Machine Learning', 'Git', 'Data Structures', 'Algorithms', 'JavaScript', 'AWS', 'Django']",2,1,4,Placed,70.17
+STU0053,Michael Yang,hannahwilliams@example.com,MECH,4,6.82,"['Django', 'Flask', 'Data Structures', 'Java', 'AWS', 'SQL']",1,1,4,Not Placed,56.29
+STU0054,Shaun Walker,john01@example.com,ECE,3,8.11,"['SQL', 'Deep Learning', 'Django']",2,2,0,Placed,86.45
+STU0055,Kelly Carroll,zimmermanbrian@example.org,IT,3,8.53,"['Git', 'PyTorch', 'Data Structures', 'Node.js', 'Python', 'C++']",2,1,4,Placed,76.12
+STU0056,Miranda Gomez,gonzalezaustin@example.com,IT,3,8.43,"['Algorithms', 'Python', 'AWS', 'SQL', 'Docker', 'Node.js']",2,2,3,Placed,90.73
+STU0057,David Hernandez,xmack@example.net,CIVIL,3,6.66,"['Flask', 'Git', 'Algorithms', 'Python']",2,1,3,Placed,70.39
+STU0058,Steve Floyd,courtneybaker@example.net,CSE,3,7.19,"['Deep Learning', 'Python', 'Docker', 'TensorFlow']",3,2,3,Placed,87.51
+STU0059,James Edwards,leah78@example.com,ECE,4,7.83,"['Data Structures', 'React', 'Java', 'SQL']",2,1,2,Placed,75.08
+STU0060,Lauren Wiley,deborahsparks@example.org,CSE,3,8.48,"['Docker', 'Flask', 'Git', 'SQL', 'Algorithms']",1,1,2,Not Placed,64.3
+STU0061,Joseph Johnson,valeriemartin@example.org,IT,3,7.02,"['JavaScript', 'Java', 'Python', 'C++']",1,0,1,Not Placed,44.08
+STU0062,Christopher Ross,sethmckay@example.net,MECH,3,7.31,"['Algorithms', 'C++', 'Node.js', 'Django']",3,1,4,Placed,76.01
+STU0063,Jennifer Woods,bradley38@example.com,CIVIL,4,6.39,"['C++', 'React', 'TensorFlow', 'Java', 'Algorithms', 'Python', 'SQL']",3,2,1,Placed,88.72
+STU0064,Ryan Mcintosh,melissa67@example.org,CSE,3,6.3,"['Django', 'C++', 'TensorFlow']",3,2,2,Placed,83.22
+STU0065,Sarah Johnson,sheltonmiguel@example.net,CSE,4,8.31,"['Git', 'AWS', 'JavaScript', 'Flask', 'PyTorch', 'React', 'Python']",2,1,2,Placed,73.68
+STU0066,Nathaniel Stevens,cainlisa@example.com,IT,4,8.86,"['SQL', 'Git', 'React', 'AWS', 'Flask', 'PyTorch']",2,2,3,Placed,90.42
+STU0067,Thomas Anderson,lthomas@example.net,CIVIL,4,7.43,"['Flask', 'PyTorch', 'Django', 'Git', 'Java', 'SQL']",2,0,2,Not Placed,55.21
+STU0068,Tiffany Velazquez,susancruz@example.com,MECH,4,8.5,"['Algorithms', 'PyTorch', 'React']",2,0,2,Not Placed,59.01
+STU0069,Kristina Davis,vdavis@example.net,CIVIL,3,7.86,"['Flask', 'Python', 'Node.js', 'Java', 'C++']",3,1,3,Placed,78.65
+STU0070,Karen Davis,heatherdougherty@example.org,MECH,4,6.85,"['Data Structures', 'Python', 'JavaScript', 'SQL', 'C++', 'Node.js']",3,0,3,Not Placed,61.92
+STU0071,John Tran,kelseyclark@example.net,MECH,4,7.86,"['Machine Learning', 'AWS', 'Git', 'Deep Learning', 'Flask', 'React', 'Docker']",3,1,2,Placed,75.73
+STU0072,Tyler Richardson,hrojas@example.net,ECE,3,9.04,"['C++', 'Node.js', 'PyTorch', 'Java']",3,2,1,Placed,96.4
+STU0073,Lisa Figueroa,stewartemily@example.com,MECH,3,7.46,"['Flask', 'Machine Learning', 'TensorFlow', 'Java', 'Git', 'C++']",2,0,2,Not Placed,54.36
+STU0074,Lydia Mullins,wrivera@example.com,IT,4,9.06,"['Deep Learning', 'SQL', 'Flask']",1,0,1,Not Placed,48.26
+STU0075,Joseph Banks,evansapril@example.net,CSE,4,5.0,"['C++', 'Python', 'TensorFlow', 'Django', 'Data Structures', 'Git']",2,0,3,Not Placed,46.5
+STU0076,Christine Blankenship,jessicajones@example.org,CSE,3,8.32,"['JavaScript', 'Docker', 'Algorithms']",1,2,1,Placed,78.29
+STU0077,Olivia White,awright@example.org,IT,3,7.59,"['TensorFlow', 'JavaScript', 'Django', 'Java', 'Flask', 'Docker', 'Node.js']",3,2,4,Placed,90.06
+STU0078,Tara Simon,greenmikayla@example.net,IT,3,7.2,"['Data Structures', 'Deep Learning', 'TensorFlow', 'Git', 'Algorithms', 'Node.js']",2,2,4,Placed,84.8
+STU0079,Sharon Neal,hedwards@example.org,ECE,3,7.59,"['Node.js', 'Deep Learning', 'Flask']",3,0,1,Not Placed,58.37
+STU0080,Seth Ray,jeffreymoore@example.com,CSE,3,5.51,"['JavaScript', 'React', 'Python', 'Node.js', 'Django', 'AWS', 'TensorFlow']",2,1,2,Not Placed,61.62
+STU0081,Melissa Matthews,amanda78@example.com,ECE,4,7.28,"['Data Structures', 'JavaScript', 'Django', 'Deep Learning', 'SQL']",3,2,0,Placed,91.32
+STU0082,Catherine Wilson,ecollins@example.net,IT,4,7.86,"['Django', 'SQL', 'Flask', 'Git', 'JavaScript', 'Java', 'Python']",1,1,3,Not Placed,62.0
+STU0083,Anita Patrick,samantha18@example.net,IT,4,8.98,"['Data Structures', 'TensorFlow', 'Docker']",2,2,3,Placed,89.91
+STU0084,John Walters,kingbrendan@example.com,CSE,3,6.98,"['Java', 'Git', 'PyTorch']",3,1,1,Placed,74.93
+STU0085,Deborah Hunter,daniel38@example.com,CIVIL,4,6.69,"['Python', 'Flask', 'Java', 'Docker', 'Data Structures', 'JavaScript', 'Django']",3,2,1,Placed,89.05
+STU0086,James Pope,fscott@example.org,CSE,3,7.0,"['Git', 'Algorithms', 'JavaScript', 'Django', 'React', 'Node.js', 'Deep Learning']",2,2,2,Placed,83.85
+STU0087,Jennifer Lewis,kevin14@example.org,CSE,4,8.42,"['Algorithms', 'TensorFlow', 'Docker', 'Git', 'Deep Learning', 'Flask']",1,1,2,Not Placed,60.66
+STU0088,William Brady,ohubbard@example.org,CIVIL,3,7.83,"['C++', 'Docker', 'Python', 'PyTorch', 'Git']",3,1,1,Placed,77.92
+STU0089,Tiffany Keller,xcherry@example.com,MECH,4,6.97,"['AWS', 'Algorithms', 'Data Structures', 'Docker', 'Python', 'C++', 'SQL']",3,0,3,Not Placed,61.45
+STU0090,Leslie Perry,gabriela47@example.com,CSE,4,8.01,"['Python', 'Django', 'React']",2,2,0,Placed,88.05
+STU0091,James Adams,denniscarroll@example.org,MECH,4,7.6,"['C++', 'Data Structures', 'Deep Learning', 'PyTorch']",1,1,3,Not Placed,56.89
+STU0092,John Davila,christopher24@example.org,IT,3,8.47,"['Algorithms', 'Django', 'Data Structures', 'Flask', 'JavaScript', 'Node.js']",1,2,0,Placed,78.37
+STU0093,Ryan Johnson,scervantes@example.com,MECH,4,6.8,"['Git', 'PyTorch', 'Flask', 'Deep Learning', 'Python']",2,2,1,Placed,81.59
+STU0094,Heather Lopez,becky13@example.com,CIVIL,4,7.17,"['Deep Learning', 'Algorithms', 'AWS', 'React', 'Flask', 'Docker']",3,1,1,Placed,73.19
+STU0095,Robin Leonard,danielthompson@example.com,CIVIL,4,7.11,"['Docker', 'Django', 'Git', 'Python']",2,2,3,Placed,84.93
+STU0096,Marcus Lee,johnsonaudrey@example.org,CSE,4,6.04,"['Algorithms', 'Java', 'SQL', 'Flask']",3,1,0,Placed,73.15
+STU0097,Alexis Flowers,jennifer25@example.com,MECH,4,7.8,"['Data Structures', 'Python', 'SQL', 'Node.js', 'Git', 'PyTorch', 'JavaScript']",1,1,4,Not Placed,62.18
+STU0098,Richard Gomez,angelajacobson@example.com,CSE,3,7.76,"['JavaScript', 'PyTorch', 'Docker', 'React', 'Machine Learning', 'AWS']",2,2,1,Placed,84.04
+STU0099,Timothy Parrish,matthewsnatalie@example.com,CSE,4,7.51,"['Django', 'JavaScript', 'Git', 'Java', 'Docker']",3,2,1,Placed,92.22
+STU0100,Juan Gordon,melinda11@example.com,MECH,4,7.27,"['Python', 'Java', 'PyTorch', 'Docker', 'Deep Learning']",2,1,1,Not Placed,67.86
+STU0101,Ashley Moore,walter08@example.com,IT,4,6.08,"['Machine Learning', 'Git', 'React', 'JavaScript']",1,0,4,Not Placed,38.84
+STU0102,Timothy Randall,lshannon@example.net,CIVIL,4,7.08,"['Algorithms', 'SQL', 'Django', 'Deep Learning']",3,1,0,Placed,75.07
+STU0103,Steven Burton,jessica52@example.net,CIVIL,4,7.16,"['TensorFlow', 'React', 'JavaScript', 'Django', 'Machine Learning', 'Deep Learning']",2,2,3,Placed,81.13
+STU0104,Brad Lopez,lauraferguson@example.org,MECH,4,6.7,"['Node.js', 'Docker', 'Algorithms', 'Java', 'C++']",2,2,2,Placed,82.99
+STU0105,Thomas Young,johnpayne@example.org,CSE,4,7.34,"['Docker', 'Flask', 'Python']",3,2,2,Placed,90.35
+STU0106,Aaron Roberts,simpsonbrian@example.net,ECE,3,7.9,"['AWS', 'Django', 'Node.js', 'TensorFlow']",2,2,0,Placed,83.62
+STU0107,Joy Bell,pmarquez@example.net,MECH,4,9.39,"['Data Structures', 'Java', 'AWS', 'Algorithms', 'JavaScript']",1,1,1,Not Placed,68.54
+STU0108,Joshua Shaffer,dcampbell@example.net,CIVIL,4,7.67,"['SQL', 'AWS', 'Flask', 'Git']",1,1,2,Not Placed,60.2
+STU0109,Anthony Gould,lisa83@example.com,CIVIL,4,7.76,"['Data Structures', 'JavaScript', 'SQL']",1,2,0,Placed,79.03
+STU0110,Daniel Ramos,washingtonjulia@example.com,MECH,4,7.43,"['Python', 'Flask', 'C++', 'Django', 'React', 'PyTorch']",3,2,2,Placed,89.7
+STU0111,Colleen Reyes,michelephelps@example.org,MECH,3,5.58,"['Django', 'Algorithms', 'Python']",3,2,0,Placed,86.32
+STU0112,Lisa Guerrero,edward64@example.org,CSE,3,7.47,"['TensorFlow', 'Git', 'C++', 'JavaScript', 'Python', 'Machine Learning']",2,1,1,Placed,70.89
+STU0113,Lacey Thomas,jeremyfigueroa@example.com,IT,3,7.56,"['SQL', 'Docker', 'Data Structures', 'React', 'PyTorch', 'AWS', 'Machine Learning']",3,1,3,Placed,75.81
+STU0114,Anthony Hicks,david31@example.org,MECH,3,9.96,"['Algorithms', 'Git', 'Flask']",1,2,3,Placed,85.85
+STU0115,Michael Nielsen,davisamy@example.net,CSE,4,7.31,"['Django', 'AWS', 'C++', 'PyTorch', 'React', 'Flask']",3,1,2,Placed,72.73
+STU0116,Barbara Copeland,kevin78@example.net,IT,3,7.8,"['C++', 'Data Structures', 'JavaScript', 'PyTorch']",1,2,0,Placed,74.96
+STU0117,Gary Rodriguez,ryan20@example.com,IT,3,7.47,"['Django', 'SQL', 'Node.js', 'Java', 'Git']",3,0,1,Not Placed,63.26
+STU0118,David Dean,daniel39@example.org,MECH,3,6.33,"['SQL', 'Python', 'Flask', 'Git', 'JavaScript']",1,2,0,Placed,71.93
+STU0119,Mark Williams,mariameyer@example.org,MECH,3,8.64,"['SQL', 'Python', 'AWS']",1,2,1,Placed,80.57
+STU0120,Brian James,chase09@example.com,CIVIL,4,8.25,"['Java', 'SQL', 'Git', 'Flask', 'Deep Learning']",3,0,2,Not Placed,65.21
+STU0121,Jessica Campbell,michellewagner@example.org,CIVIL,3,8.29,"['C++', 'Data Structures', 'Django', 'TensorFlow', 'Python', 'AWS', 'PyTorch']",3,1,0,Placed,78.31
+STU0122,Gina Smith,ericksondanielle@example.com,MECH,3,6.59,"['Docker', 'Git', 'C++', 'Django', 'AWS', 'Data Structures']",1,0,0,Not Placed,39.86
+STU0123,Deborah Bishop,sherri44@example.org,CIVIL,4,8.9,"['Flask', 'PyTorch', 'Docker', 'TensorFlow']",3,1,0,Placed,77.11
+STU0124,Darrell Kelley,kaitlinfoster@example.net,CIVIL,4,6.1,"['Deep Learning', 'Node.js', 'Git']",2,0,3,Not Placed,49.39
+STU0125,Cole Briggs,jacksonelijah@example.net,ECE,4,8.09,"['Git', 'C++', 'PyTorch', 'Node.js', 'React', 'Algorithms']",2,1,0,Placed,73.35
+STU0126,Ms. Katie Stein,tsmith@example.com,MECH,3,9.69,"['JavaScript', 'Deep Learning', 'Git']",1,2,4,Placed,82.76
+STU0127,Virginia Hays DDS,brenda53@example.org,CIVIL,3,6.51,"['Deep Learning', 'PyTorch', 'C++']",2,1,2,Not Placed,62.04
+STU0128,Megan Johnson,molsen@example.org,ECE,3,6.93,"['TensorFlow', 'AWS', 'C++', 'Deep Learning', 'Flask', 'Algorithms', 'JavaScript']",3,1,2,Placed,72.45
+STU0129,Kevin King,vhenry@example.com,IT,3,7.6,"['AWS', 'C++', 'Flask', 'TensorFlow', 'Machine Learning', 'Docker', 'Node.js']",3,2,4,Placed,88.83
+STU0130,Brandon Allen,dominique24@example.net,MECH,3,7.0,"['Python', 'React', 'Flask', 'AWS', 'Docker']",2,1,1,Not Placed,67.39
+STU0131,Dana Campbell,lisamorse@example.net,CSE,3,5.95,"['Docker', 'JavaScript', 'SQL', 'AWS']",3,0,3,Not Placed,55.55
+STU0132,Christian Moss,austinarellano@example.net,IT,3,7.57,"['Data Structures', 'PyTorch', 'React', 'Algorithms', 'SQL', 'AWS']",2,2,0,Placed,86.77
+STU0133,Melissa Doyle,sierrabeltran@example.com,CIVIL,4,6.44,"['React', 'Java', 'JavaScript', 'SQL']",2,2,4,Placed,83.75
+STU0134,Scott Rodriguez,pauldavis@example.com,CSE,4,7.97,"['Git', 'Flask', 'Node.js', 'Docker', 'Machine Learning', 'Java']",2,1,4,Placed,71.89
+STU0135,Adriana Duke,kennethrodriguez@example.com,ECE,4,6.58,"['Machine Learning', 'TensorFlow', 'Java', 'C++', 'Node.js', 'Deep Learning']",1,0,1,Not Placed,37.32
+STU0136,Caitlin Gonzales,jeffreyhorton@example.com,CIVIL,3,9.05,"['Flask', 'TensorFlow', 'PyTorch', 'Java']",1,1,1,Not Placed,61.2
+STU0137,Carla Taylor,gillerica@example.org,CSE,4,6.72,"['Deep Learning', 'Django', 'AWS', 'Java', 'Node.js', 'Algorithms']",1,1,0,Not Placed,54.37
+STU0138,William Campbell,jonathanjohnston@example.org,MECH,3,7.18,"['Git', 'Docker', 'Deep Learning', 'SQL', 'Java']",2,0,4,Not Placed,54.91
+STU0139,James Holmes,dickersonmelinda@example.com,CIVIL,3,8.31,"['AWS', 'JavaScript', 'Git', 'Algorithms', 'Java', 'C++']",2,2,3,Placed,90.75
+STU0140,Sean Stephens,scameron@example.com,CSE,3,6.27,"['PyTorch', 'Django', 'Deep Learning', 'Docker', 'JavaScript']",1,2,2,Not Placed,65.08
+STU0141,Carl Villegas,johnthompson@example.net,IT,3,7.73,"['SQL', 'Django', 'C++', 'JavaScript', 'Deep Learning']",1,0,0,Not Placed,43.91
+STU0142,Colleen Montgomery DVM,timothy77@example.com,IT,4,8.81,"['Algorithms', 'Data Structures', 'Machine Learning', 'PyTorch']",3,2,2,Placed,96.98
+STU0143,Kristina Miller,tmckenzie@example.org,MECH,3,5.89,"['Data Structures', 'JavaScript', 'Algorithms', 'Django']",3,1,2,Placed,72.57
+STU0144,Melissa Elliott,linda28@example.org,CSE,4,7.68,"['JavaScript', 'TensorFlow', 'Data Structures', 'Django', 'Python', 'Git', 'React']",2,0,3,Not Placed,57.45
+STU0145,David Winters,trodriguez@example.net,IT,4,7.76,"['Deep Learning', 'Java', 'Data Structures', 'Algorithms', 'Docker', 'TensorFlow', 'PyTorch']",1,1,4,Not Placed,58.18
+STU0146,Valerie Miranda,stephaniemiller@example.net,CSE,3,8.28,"['Java', 'Data Structures', 'C++', 'Docker']",2,2,0,Placed,89.63
+STU0147,Jeremy Thomas,michael99@example.net,CIVIL,4,6.26,"['Data Structures', 'Deep Learning', 'React', 'Algorithms']",2,1,2,Not Placed,66.55
+STU0148,David Jarvis,kkramer@example.com,MECH,3,6.18,"['Java', 'PyTorch', 'JavaScript', 'React', 'Deep Learning', 'Flask', 'Machine Learning']",2,1,2,Not Placed,63.0
+STU0149,Randall Hubbard,garciajennifer@example.net,CIVIL,3,8.02,"['SQL', 'AWS', 'TensorFlow']",3,2,4,Placed,92.09
+STU0150,Sarah Rogers,aguilarbeth@example.com,IT,3,7.8,"['TensorFlow', 'Docker', 'PyTorch']",1,2,3,Not Placed,69.19
+STU0151,Justin Lopez,kimberly30@example.net,ECE,3,7.75,"['AWS', 'Python', 'Deep Learning', 'SQL', 'JavaScript', 'C++', 'React']",2,0,1,Not Placed,56.86
+STU0152,Bryan Butler,morrisonjoy@example.net,IT,3,7.85,"['TensorFlow', 'C++', 'Java']",3,1,4,Placed,76.39
+STU0153,Edward Marshall,stephaniecook@example.org,CIVIL,3,6.82,"['SQL', 'React', 'Machine Learning', 'Git', 'AWS', 'Docker']",3,0,3,Not Placed,58.78
+STU0154,Michael Galloway,sbrown@example.net,IT,3,7.73,"['Django', 'Data Structures', 'TensorFlow', 'Docker', 'AWS']",2,0,2,Not Placed,54.13
+STU0155,Thomas Potter,martinezjessica@example.com,IT,4,7.79,"['Node.js', 'AWS', 'Data Structures', 'Django', 'Docker', 'SQL']",2,2,1,Placed,86.67
+STU0156,Robert Jackson,moniqueevans@example.com,IT,3,6.79,"['SQL', 'Flask', 'Java', 'PyTorch']",2,1,4,Not Placed,67.14
+STU0157,William Watts,ywashington@example.net,IT,3,9.37,"['TensorFlow', 'JavaScript', 'React']",2,1,3,Placed,76.46
+STU0158,Linda James,darrell13@example.net,CSE,4,7.97,"['Django', 'Data Structures', 'AWS']",1,1,4,Not Placed,59.9
+STU0159,Leah Archer,robertpollard@example.org,CSE,4,6.31,"['Django', 'Docker', 'JavaScript', 'React', 'C++']",1,1,1,Not Placed,52.63
+STU0160,Tracey Mccall,alex96@example.com,CIVIL,4,8.16,"['Java', 'TensorFlow', 'Algorithms', 'AWS']",1,2,4,Placed,75.63
+STU0161,Michele Farmer,kylie82@example.net,IT,4,6.53,"['JavaScript', 'Python', 'Flask']",1,0,0,Not Placed,41.1
+STU0162,Tyler Martinez,ericknox@example.net,IT,4,8.29,"['Django', 'TensorFlow', 'C++', 'Python', 'Algorithms']",2,2,0,Placed,88.75
+STU0163,Matthew Cook,vpena@example.org,MECH,4,8.66,"['Algorithms', 'Python', 'Django']",3,0,0,Not Placed,68.63
+STU0164,Alyssa Martin,alexandra39@example.net,CSE,3,6.68,"['AWS', 'Django', 'Git', 'JavaScript', 'PyTorch', 'Algorithms', 'Java']",3,1,3,Placed,73.57
+STU0165,David White,martintammy@example.com,MECH,3,8.46,"['Java', 'Docker', 'AWS', 'SQL', 'Algorithms', 'Python']",2,0,0,Not Placed,61.35
+STU0166,Lindsey Crawford,terrythornton@example.com,CIVIL,4,7.91,"['PyTorch', 'SQL', 'Java', 'React', 'Flask', 'Data Structures', 'Deep Learning']",1,2,1,Placed,74.65
+STU0167,Jessica Santiago,hrivera@example.net,ECE,3,8.32,"['JavaScript', 'Data Structures', 'Java', 'SQL']",1,0,2,Not Placed,50.79
+STU0168,Morgan Evans,coledebra@example.org,MECH,4,9.4,"['Machine Learning', 'Docker', 'Algorithms', 'SQL', 'Python']",3,0,0,Placed,70.99
+STU0169,Patricia Miller,schristensen@example.com,CIVIL,4,7.25,"['Flask', 'C++', 'AWS', 'Node.js', 'Data Structures']",3,1,1,Placed,75.02
+STU0170,Carrie Peterson,alejandro63@example.com,CIVIL,3,6.75,"['Algorithms', 'AWS', 'Flask', 'Docker', 'Java', 'Machine Learning']",2,0,4,Not Placed,51.49
+STU0171,Brenda Wood,elijah12@example.org,CIVIL,4,6.61,"['PyTorch', 'C++', 'JavaScript', 'React', 'Deep Learning']",2,1,1,Not Placed,64.64
+STU0172,Robert Flynn,sarah68@example.com,MECH,3,6.68,"['AWS', 'Data Structures', 'Java', 'Deep Learning', 'Git', 'React']",3,1,0,Placed,73.74
+STU0173,Matthew Chang,fpowers@example.org,CSE,3,7.42,"['AWS', 'Machine Learning', 'React', 'Python', 'JavaScript', 'TensorFlow']",3,1,0,Placed,75.19
+STU0174,Autumn Meyers,andrademichael@example.com,ECE,4,7.84,"['AWS', 'Deep Learning', 'Docker', 'TensorFlow']",1,2,2,Not Placed,69.86
+STU0175,Jennifer Marquez,santanavanessa@example.com,MECH,3,7.78,"['Data Structures', 'JavaScript', 'SQL', 'Flask', 'React']",2,1,0,Placed,73.51
+STU0176,Kayla Poole,kristie53@example.net,MECH,4,8.33,"['React', 'Algorithms', 'Docker']",3,0,3,Not Placed,65.31
+STU0177,Steven Bennett,ikelly@example.com,CIVIL,3,7.51,"['TensorFlow', 'Algorithms', 'Node.js', 'Java']",1,0,3,Not Placed,43.8
+STU0178,Mark Carroll,katherinerobbins@example.net,MECH,4,8.95,"['PyTorch', 'AWS', 'JavaScript']",3,2,1,Placed,94.81
+STU0179,Megan Chapman,antonio57@example.net,ECE,4,7.24,"['AWS', 'Machine Learning', 'Django', 'Java']",1,0,0,Not Placed,40.44
+STU0180,Elizabeth Henderson,tracy29@example.org,CSE,3,10.0,"['Deep Learning', 'AWS', 'Data Structures', 'Docker', 'Flask']",1,2,2,Placed,81.2
+STU0181,Jennifer Russell,russellbrennan@example.org,MECH,3,8.13,"['Algorithms', 'Machine Learning', 'Git', 'Docker', 'Node.js', 'TensorFlow']",1,0,3,Not Placed,45.5
+STU0182,Brandi Dalton,bethrichardson@example.org,IT,3,6.64,"['Machine Learning', 'AWS', 'SQL', 'Data Structures', 'Git', 'Docker']",3,2,1,Placed,89.07
+STU0183,Julie Serrano,wilsonjasmine@example.net,MECH,3,6.43,"['Machine Learning', 'Java', 'C++', 'Flask', 'JavaScript', 'SQL']",1,0,2,Not Placed,39.72
+STU0184,Sabrina Stevens,walkerjodi@example.org,MECH,3,7.98,"['TensorFlow', 'JavaScript', 'Flask', 'C++', 'PyTorch', 'Algorithms', 'SQL']",1,2,4,Placed,74.93
+STU0185,Morgan Edwards,christiansanders@example.net,CSE,3,7.28,"['SQL', 'React', 'PyTorch', 'Git']",3,0,0,Not Placed,61.61
+STU0186,Jacob Rodriguez,sarah71@example.net,MECH,4,8.21,"['Flask', 'Node.js', 'Git', 'TensorFlow', 'PyTorch', 'Python', 'Django']",3,2,3,Placed,93.0
+STU0187,Marcus Morse,kmiller@example.org,ECE,4,7.97,"['Docker', 'TensorFlow', 'Data Structures', 'Java']",3,0,3,Not Placed,62.89
+STU0188,Jose Gordon,andrew39@example.com,MECH,4,7.43,"['Data Structures', 'Node.js', 'PyTorch', 'TensorFlow', 'JavaScript', 'React']",3,1,1,Placed,75.21
+STU0189,Gwendolyn Torres,beanandrea@example.com,CIVIL,3,6.65,"['Machine Learning', 'C++', 'PyTorch', 'Deep Learning', 'Django']",1,1,1,Not Placed,51.01
+STU0190,Norman Reynolds,matthew21@example.org,ECE,3,5.99,"['Java', 'TensorFlow', 'Docker']",3,1,2,Not Placed,67.94
+STU0191,Jill Silva,caldwelljoshua@example.org,CSE,3,7.05,"['PyTorch', 'Node.js', 'React', 'Django', 'Flask', 'Data Structures', 'Docker']",2,1,3,Not Placed,66.93
+STU0192,John Mckenzie,samueltodd@example.net,IT,4,8.36,"['Data Structures', 'Django', 'Node.js', 'TensorFlow', 'React', 'Python', 'Docker']",2,1,2,Placed,73.43
+STU0193,Christopher Morris,vsimmons@example.net,CSE,4,7.71,"['Python', 'C++', 'Git', 'JavaScript', 'SQL', 'AWS', 'React']",2,1,0,Placed,73.43
+STU0194,Mrs. Mary Castillo,ncross@example.net,IT,4,6.25,"['Deep Learning', 'Node.js', 'AWS', 'Flask', 'SQL', 'Java', 'Machine Learning']",3,1,4,Placed,70.16
+STU0195,Sarah Miller,harold45@example.org,ECE,3,7.67,"['C++', 'SQL', 'Deep Learning', 'Node.js', 'React', 'Docker', 'Git']",3,1,4,Placed,77.12
+STU0196,Jacqueline Garcia,gcalderon@example.net,IT,4,7.89,"['Docker', 'Machine Learning', 'Java', 'Python', 'Data Structures', 'JavaScript', 'AWS']",2,1,1,Placed,72.83
+STU0197,Louis Lee,mullengregory@example.org,MECH,4,6.62,"['Machine Learning', 'SQL', 'PyTorch', 'Data Structures', 'TensorFlow', 'React', 'JavaScript']",2,2,4,Placed,81.46
+STU0198,Kathleen Larson,jennifer17@example.org,CSE,4,7.65,"['Deep Learning', 'Algorithms', 'TensorFlow', 'Django', 'Git', 'Python', 'React']",2,2,4,Placed,86.04
+STU0199,Anthony Wilson,mwilliamson@example.com,ECE,3,7.56,"['Python', 'Algorithms', 'Flask', 'PyTorch', 'Docker']",3,2,4,Placed,91.23
+STU0200,Deborah Williamson,xcooke@example.org,IT,3,6.36,"['React', 'Machine Learning', 'Docker', 'JavaScript', 'Git', 'PyTorch']",1,0,1,Not Placed,37.93
+STU0201,Michael Garcia,trujillochristopher@example.org,ECE,4,7.86,"['Data Structures', 'PyTorch', 'Git']",1,1,4,Not Placed,61.43
+STU0202,Matthew Randolph,ejohnson@example.org,IT,4,8.06,"['Algorithms', 'Java', 'SQL', 'Flask', 'C++', 'Data Structures', 'React']",3,1,2,Placed,80.81
+STU0203,Monica Dixon,shannon27@example.com,MECH,4,8.58,"['Data Structures', 'PyTorch', 'AWS', 'Machine Learning']",3,2,1,Placed,93.83
+STU0204,George Walton,christinavazquez@example.org,ECE,4,8.55,"['Flask', 'TensorFlow', 'Django', 'SQL']",2,2,2,Placed,87.72
+STU0205,Robert Cantrell MD,ddaugherty@example.net,CIVIL,4,6.12,"['AWS', 'Flask', 'TensorFlow', 'Java', 'Algorithms', 'PyTorch']",3,1,1,Not Placed,68.99
+STU0206,Abigail Owens,ushah@example.org,CIVIL,3,6.56,"['Java', 'TensorFlow', 'JavaScript', 'React', 'Django']",3,1,1,Placed,71.65
+STU0207,Tina Burton,cassandramoore@example.org,CSE,3,8.02,"['Flask', 'Deep Learning', 'SQL', 'Java', 'TensorFlow', 'AWS', 'Git']",1,0,1,Not Placed,44.63
+STU0208,Jared Jenkins,johnstoncrystal@example.org,CSE,3,8.01,"['C++', 'Git', 'PyTorch']",3,1,0,Placed,78.06
+STU0209,Tricia Greene,johnny55@example.net,CSE,3,8.02,"['React', 'Git', 'Algorithms', 'Django', 'PyTorch', 'C++', 'SQL']",2,1,4,Placed,73.35
+STU0210,Donald Mason,gmckinney@example.com,CIVIL,4,10.0,"['Deep Learning', 'Java', 'React', 'Node.js']",1,0,1,Not Placed,52.25
+STU0211,Terrence Blake,jesse85@example.net,MECH,4,8.07,"['Java', 'Python', 'TensorFlow', 'Algorithms', 'Data Structures']",1,1,4,Not Placed,63.28
+STU0212,Lisa Taylor,jhicks@example.net,CIVIL,4,8.64,"['Algorithms', 'SQL', 'Data Structures', 'Machine Learning', 'C++', 'Docker', 'Java']",2,0,1,Not Placed,61.69
+STU0213,Mariah Terrell,ysanders@example.org,CIVIL,4,8.45,"['PyTorch', 'TensorFlow', 'Node.js']",1,2,4,Placed,72.82
+STU0214,Andrew Ferguson,hernandezcarrie@example.com,ECE,3,8.15,"['JavaScript', 'Docker', 'C++', 'Deep Learning', 'Data Structures']",2,1,2,Placed,72.61
+STU0215,Alexander Scott,daniel51@example.org,CSE,4,7.18,"['Django', 'Data Structures', 'Flask', 'React', 'SQL', 'TensorFlow']",3,2,2,Placed,89.74
+STU0216,Samantha Rodriguez,xhaley@example.com,IT,4,8.26,"['Java', 'C++', 'Data Structures', 'SQL']",1,1,0,Not Placed,64.79
+STU0217,Mallory Stein,portiz@example.net,IT,4,6.73,"['AWS', 'Django', 'Machine Learning', 'JavaScript', 'Algorithms']",1,1,3,Not Placed,54.91
+STU0218,Joshua Brown,joshualeblanc@example.org,IT,4,7.26,"['Algorithms', 'Node.js', 'Django', 'PyTorch', 'Docker', 'TensorFlow', 'Java']",3,1,0,Placed,73.77
+STU0219,Michelle Martinez,timothyreed@example.org,CIVIL,3,7.01,"['C++', 'Java', 'Node.js', 'TensorFlow', 'Flask', 'JavaScript', 'Docker']",2,2,1,Placed,82.2
+STU0220,Daniel Herman,qortega@example.com,CIVIL,3,7.58,"['Algorithms', 'JavaScript', 'Data Structures', 'Docker', 'Python', 'Django', 'Machine Learning']",3,1,4,Placed,78.04
+STU0221,Henry Thompson,monique67@example.org,IT,3,9.81,"['TensorFlow', 'Python', 'Docker', 'SQL', 'Git', 'Machine Learning']",3,0,0,Placed,71.26
+STU0222,Mr. Ricky Rose,ricestacey@example.com,CIVIL,3,5.63,"['AWS', 'JavaScript', 'Java', 'Data Structures', 'Algorithms', 'Django']",1,1,1,Not Placed,52.53
+STU0223,Michael Kerr,shannondavis@example.net,IT,3,8.19,"['AWS', 'Docker', 'Data Structures', 'Git', 'Node.js', 'Algorithms']",1,2,2,Placed,77.75
+STU0224,John Williams,markmendoza@example.com,CSE,3,5.89,"['React', 'Docker', 'SQL']",3,0,2,Not Placed,55.55
+STU0225,Sabrina Holland,elizabethabbott@example.net,ECE,4,7.03,"['Deep Learning', 'Git', 'Docker', 'Machine Learning', 'C++', 'Data Structures']",2,1,1,Not Placed,68.11
+STU0226,Angela Williams,lisa15@example.net,CSE,3,8.59,"['Java', 'Git', 'Python']",1,0,4,Not Placed,52.36
+STU0227,Reginald Scott,vsteele@example.org,CIVIL,4,7.56,"['Data Structures', 'Java', 'Django']",3,0,1,Not Placed,63.26
+STU0228,Melissa Howard,ahuynh@example.org,IT,4,6.42,"['Node.js', 'Java', 'SQL', 'Flask', 'Algorithms', 'C++', 'AWS']",3,1,1,Placed,72.97
+STU0229,Samantha Lewis,amanda52@example.org,IT,3,6.78,"['SQL', 'Machine Learning', 'Django', 'Node.js', 'Deep Learning']",2,0,3,Not Placed,50.94
+STU0230,Renee Malone,robertsmichael@example.org,CIVIL,4,8.18,"['Algorithms', 'Java', 'AWS', 'PyTorch', 'Data Structures', 'Node.js', 'Flask']",2,2,1,Placed,88.15
+STU0231,Angela Trevino,vaughnchristopher@example.net,ECE,4,6.77,"['Docker', 'React', 'Algorithms', 'C++', 'Git']",1,1,0,Not Placed,56.88
+STU0232,Denise Lynch,michelle64@example.com,CSE,4,7.72,"['Git', 'Deep Learning', 'SQL', 'Node.js', 'C++', 'Algorithms', 'Machine Learning']",2,2,2,Placed,87.15
+STU0233,Anthony Cooper,lpadilla@example.com,IT,3,7.55,"['Deep Learning', 'Node.js', 'Java']",2,1,0,Not Placed,69.18
+STU0234,Angela Rice,dawn87@example.net,CSE,3,6.85,"['Deep Learning', 'Node.js', 'Algorithms', 'C++']",2,1,1,Not Placed,67.39
+STU0235,Jose Wong,michelecampbell@example.net,IT,4,9.64,"['Algorithms', 'Django', 'Node.js']",2,0,2,Not Placed,64.58
+STU0236,John Castillo,oscott@example.org,CSE,4,8.13,"['Data Structures', 'AWS', 'TensorFlow', 'SQL', 'React', 'Flask']",2,1,2,Placed,72.54
+STU0237,Jonathan Gilbert,lbryan@example.net,ECE,3,5.47,"['AWS', 'PyTorch', 'Git', 'Python']",3,0,2,Not Placed,53.65
+STU0238,Diana Miller,anthonybutler@example.org,CIVIL,4,7.69,"['Git', 'TensorFlow', 'SQL', 'C++', 'React', 'Data Structures', 'Node.js']",3,0,2,Not Placed,63.46
+STU0239,Angel Bowman,joanglenn@example.net,IT,4,6.84,"['Algorithms', 'Data Structures', 'React', 'AWS', 'Docker', 'Deep Learning']",1,0,1,Not Placed,40.35
+STU0240,Sonia Gibbs,jennifer85@example.com,CIVIL,3,8.35,"['Java', 'Machine Learning', 'Deep Learning', 'Git', 'Data Structures', 'Algorithms', 'PyTorch']",1,0,1,Not Placed,47.27
+STU0241,Nathan Hoffman,james47@example.net,MECH,3,6.71,"['SQL', 'Python', 'Node.js']",3,1,4,Placed,76.83
+STU0242,Anthony Baker,hayesjacob@example.com,IT,4,7.39,"['Algorithms', 'Deep Learning', 'Python', 'Machine Learning', 'Flask', 'Git', 'Node.js']",1,0,4,Not Placed,43.4
+STU0243,Valerie Henry,davidschroeder@example.org,IT,3,8.0,"['Python', 'Machine Learning', 'Git', 'Docker', 'JavaScript']",1,0,1,Not Placed,46.82
+STU0244,Oscar Riggs,jason83@example.com,MECH,4,8.37,"['Machine Learning', 'Flask', 'AWS', 'SQL']",2,0,3,Not Placed,57.71
+STU0245,Michael Munoz,jessica03@example.org,CSE,4,6.3,"['Django', 'Deep Learning', 'TensorFlow', 'PyTorch', 'Git', 'Java', 'Data Structures']",3,0,3,Not Placed,55.34
+STU0246,Adam Farmer,robinsonjonathan@example.net,CIVIL,4,7.17,"['Deep Learning', 'Algorithms', 'Java', 'PyTorch', 'Python', 'AWS']",1,0,2,Not Placed,41.66
+STU0247,Heather Brown PhD,marissa39@example.org,CSE,3,7.03,"['C++', 'Machine Learning', 'Java', 'Deep Learning', 'Data Structures', 'AWS', 'TensorFlow']",2,1,2,Not Placed,66.81
+STU0248,Miss Rachel Brown,johnathanmcbride@example.com,CSE,4,6.85,"['Java', 'React', 'PyTorch', 'Python', 'C++', 'TensorFlow', 'JavaScript']",3,1,1,Placed,73.39
+STU0249,Anna Mclaughlin MD,stevenwarren@example.org,CSE,4,9.27,"['Django', 'Docker', 'PyTorch', 'Node.js', 'Machine Learning', 'AWS', 'JavaScript']",3,2,0,Placed,95.92
+STU0250,Theodore Williams,caitlin00@example.org,IT,4,7.9,"['Git', 'Django', 'JavaScript']",2,2,2,Placed,88.62
+STU0251,Virginia Price,briana82@example.com,IT,4,6.24,"['Flask', 'Data Structures', 'Algorithms']",1,1,3,Not Placed,55.96
+STU0252,Allen Terry,kathleen84@example.com,CSE,3,8.42,"['Docker', 'JavaScript', 'TensorFlow', 'Deep Learning']",1,2,2,Placed,73.67
+STU0253,Andrew Mills,joseph47@example.net,CSE,3,9.62,"['Docker', 'SQL', 'Deep Learning', 'React']",2,0,2,Not Placed,62.74
+STU0254,Lisa Cross,cantrellmary@example.com,IT,4,8.53,"['AWS', 'Flask', 'C++', 'JavaScript', 'Java', 'Data Structures']",2,1,0,Placed,75.13
+STU0255,Amanda Salazar,jennifer86@example.com,MECH,4,5.98,"['JavaScript', 'AWS', 'Deep Learning']",3,2,0,Placed,82.92
+STU0256,Scott Webb,thines@example.org,IT,3,7.02,"['Git', 'Docker', 'JavaScript', 'AWS', 'Flask']",1,2,3,Placed,71.06
+STU0257,Tina Payne,brittany99@example.org,CSE,3,8.77,"['SQL', 'Flask', 'TensorFlow', 'Deep Learning']",2,0,3,Not Placed,57.82
+STU0258,Christine Jones,kellyrodriguez@example.org,ECE,4,6.79,"['Git', 'TensorFlow', 'Algorithms', 'Docker', 'Java']",2,1,4,Not Placed,68.37
+STU0259,Michael Fitzgerald,jameshamilton@example.com,CIVIL,4,7.94,"['Node.js', 'Data Structures', 'C++', 'JavaScript', 'SQL', 'Python', 'Deep Learning']",2,2,3,Placed,88.92
+STU0260,Brandy Gates,matthew48@example.net,CIVIL,4,8.27,"['Git', 'SQL', 'TensorFlow', 'React', 'Algorithms']",3,0,1,Not Placed,66.5
+STU0261,Teresa Olson,jocelyn60@example.net,MECH,4,6.57,"['PyTorch', 'TensorFlow', 'Algorithms', 'Machine Learning', 'Docker', 'C++']",2,1,2,Not Placed,64.29
+STU0262,William Grant,cunninghamtroy@example.org,ECE,4,7.44,"['Node.js', 'React', 'Python']",3,1,2,Placed,77.76
+STU0263,Richard Carter,ronald84@example.com,ECE,4,5.0,"['Git', 'Algorithms', 'SQL']",3,1,1,Placed,72.0
+STU0264,Rachel Ibarra,adrian23@example.net,IT,4,6.48,"['Docker', 'JavaScript', 'Data Structures', 'TensorFlow', 'Django', 'Algorithms']",2,2,4,Placed,81.4
+STU0265,Lori Jones,uthomas@example.org,MECH,3,7.25,"['AWS', 'JavaScript', 'C++']",1,2,4,Placed,71.99
+STU0266,Stephanie Chase,vsmith@example.net,CSE,4,6.25,"['Docker', 'PyTorch', 'Git']",1,0,1,Not Placed,37.01
+STU0267,Robert Fox,christinacole@example.net,IT,3,9.13,"['Machine Learning', 'Django', 'Data Structures', 'React', 'Node.js', 'Deep Learning', 'PyTorch']",3,2,2,Placed,95.82
+STU0268,Danny Welch,barbara54@example.com,CSE,3,6.07,"['Algorithms', 'C++', 'TensorFlow']",2,0,2,Not Placed,49.28
+STU0269,Thomas Vazquez,adriana80@example.org,CSE,4,7.06,"['PyTorch', 'Data Structures', 'Node.js', 'Flask', 'Django']",2,1,3,Not Placed,67.04
+STU0270,Cole Goodwin,gilmoremichelle@example.org,MECH,3,7.63,"['JavaScript', 'TensorFlow', 'Java', 'Docker', 'AWS']",1,0,1,Not Placed,42.32
+STU0271,Michele Holmes,george90@example.net,CIVIL,3,8.94,"['Machine Learning', 'React', 'Deep Learning', 'Algorithms']",3,1,3,Placed,81.02
+STU0272,Emma Norton,carolblair@example.net,ECE,4,6.06,"['React', 'Git', 'Docker', 'Python']",3,2,4,Placed,87.51
+STU0273,Matthew Hale,jbest@example.net,IT,3,8.66,"['Docker', 'Python', 'Node.js', 'C++', 'SQL', 'Deep Learning']",3,0,4,Not Placed,66.15
+STU0274,Jeffrey Aguilar,torreslauren@example.org,CIVIL,4,7.51,"['AWS', 'PyTorch', 'Node.js', 'Django']",1,1,4,Not Placed,55.04
+STU0275,Melanie Harrison,randalljoshua@example.net,MECH,3,6.52,"['Docker', 'C++', 'AWS', 'React', 'Git', 'Django']",3,0,1,Not Placed,56.57
+STU0276,Christine Gonzalez,holtholly@example.org,ECE,4,7.96,"['C++', 'Django', 'TensorFlow', 'Java', 'JavaScript']",2,2,3,Placed,86.25
+STU0277,William Thomas,kevin89@example.net,ECE,3,7.7,"['SQL', 'Docker', 'Git', 'JavaScript', 'Django', 'PyTorch', 'Flask']",3,2,3,Placed,91.8
+STU0278,Gabriel Lane,richardtaylor@example.com,MECH,3,6.9,"['SQL', 'React', 'PyTorch', 'Git', 'Django']",3,0,3,Not Placed,59.2
+STU0279,Stephanie Anderson,floresjacqueline@example.org,CIVIL,4,7.57,"['Node.js', 'Docker', 'Algorithms', 'Deep Learning']",3,1,3,Placed,75.53
+STU0280,Jason Valencia,clarkelizabeth@example.org,ECE,4,7.11,"['JavaScript', 'Python', 'Django', 'SQL']",1,1,1,Not Placed,59.46
+STU0281,Chris Archer,cchavez@example.com,IT,3,7.61,"['Algorithms', 'Machine Learning', 'C++', 'TensorFlow', 'Java', 'SQL']",3,1,3,Placed,77.45
+STU0282,Brandon Campbell DDS,jasonhenderson@example.net,CIVIL,4,8.16,"['Node.js', 'Git', 'C++', 'AWS', 'Machine Learning', 'PyTorch', 'Algorithms']",2,0,2,Not Placed,57.65
+STU0283,Michael Lee,kaylabaker@example.com,IT,4,9.09,"['Data Structures', 'C++', 'Django']",1,2,4,Placed,80.34
+STU0284,Victor Mora,pwilliams@example.net,MECH,4,6.26,"['React', 'SQL', 'Node.js', 'Git', 'C++', 'Docker']",1,2,4,Not Placed,69.55
+STU0285,Brian Johnson,courtneystevens@example.com,ECE,4,9.63,"['React', 'PyTorch', 'TensorFlow', 'SQL', 'Algorithms', 'Data Structures', 'Flask']",3,0,0,Not Placed,69.96
+STU0286,Terry Gomez,jlowe@example.org,CIVIL,4,5.55,"['SQL', 'Deep Learning', 'Django', 'JavaScript', 'AWS']",2,0,1,Not Placed,46.59
+STU0287,Olivia Harper,michael11@example.com,MECH,4,7.35,"['Flask', 'Git', 'Docker', 'Django', 'Java', 'PyTorch', 'Machine Learning']",2,2,3,Placed,83.11
+STU0288,Rachel Medina,michelleanderson@example.com,MECH,3,8.09,"['PyTorch', 'Python', 'JavaScript', 'AWS', 'Django', 'Deep Learning']",3,2,4,Placed,91.85
+STU0289,John Holmes,martinezjacob@example.net,IT,3,7.78,"['Node.js', 'Git', 'Deep Learning', 'Django', 'SQL', 'React']",2,1,4,Placed,71.62
+STU0290,Shannon Ryan,smorris@example.com,CSE,3,6.88,"['PyTorch', 'Java', 'Machine Learning', 'Algorithms', 'Deep Learning', 'Docker']",2,0,3,Not Placed,51.01
+STU0291,Cory Rivera,coledanielle@example.net,MECH,3,7.29,"['Python', 'Git', 'Node.js', 'AWS', 'JavaScript', 'PyTorch']",2,0,2,Not Placed,55.17
+STU0292,Jeremy Rodriguez,leonamy@example.net,ECE,4,7.01,"['JavaScript', 'AWS', 'React', 'Python', 'Node.js']",3,1,0,Placed,75.23
+STU0293,Keith Buchanan,rodriguezandrew@example.net,IT,3,6.91,"['Python', 'Node.js', 'Algorithms']",1,0,4,Not Placed,44.64
+STU0294,Emily Wilkerson,jenniferramirez@example.com,CIVIL,3,8.35,"['Python', 'Deep Learning', 'PyTorch', 'Git', 'Java', 'Node.js']",3,0,1,Not Placed,64.9
+STU0295,Eric Rodriguez,smithjoshua@example.org,ECE,3,7.86,"['JavaScript', 'C++', 'Machine Learning', 'React', 'Data Structures', 'SQL']",1,1,0,Not Placed,61.43
+STU0296,Matthew Mcmillan,bethany38@example.net,CIVIL,4,6.81,"['Python', 'React', 'Data Structures', 'Machine Learning', 'AWS', 'C++', 'PyTorch']",3,0,1,Not Placed,58.23
+STU0297,Anthony Jenkins,gwall@example.net,CIVIL,4,8.4,"['C++', 'SQL', 'Deep Learning']",3,2,3,Placed,94.6
+STU0298,Logan Fuller,lauramiller@example.com,IT,4,7.81,"['SQL', 'Django', 'Flask', 'PyTorch', 'Java']",1,2,0,Placed,73.63
+STU0299,Jacob Holland,smithmary@example.org,CSE,3,8.31,"['Node.js', 'Machine Learning', 'Deep Learning', 'AWS', 'Algorithms']",2,2,3,Placed,87.05
+STU0300,Jennifer Cole,bboyer@example.com,MECH,4,8.13,"['C++', 'Django', 'Algorithms', 'PyTorch', 'TensorFlow', 'Java']",3,0,1,Not Placed,62.52
+STU0301,Jaime Guerrero,christinaneal@example.net,IT,3,6.67,"['Git', 'AWS', 'React', 'Docker', 'Django', 'Data Structures']",1,0,0,Not Placed,40.18
+STU0302,Jodi Alexander,mary07@example.net,IT,4,6.94,"['Node.js', 'Java', 'Machine Learning', 'Docker', 'Deep Learning']",3,1,3,Placed,71.96
+STU0303,Patricia Brown,patriciaspencer@example.com,ECE,4,8.25,"['JavaScript', 'SQL', 'Flask', 'Java', 'Machine Learning', 'Data Structures']",3,0,3,Not Placed,65.99
+STU0304,John Cohen,connor00@example.com,CIVIL,3,8.11,"['JavaScript', 'TensorFlow', 'Git', 'AWS', 'Algorithms', 'C++', 'Python']",1,0,3,Not Placed,47.16
+STU0305,Joshua West,jacobbautista@example.com,ECE,4,7.48,"['Java', 'TensorFlow', 'React', 'Deep Learning', 'Python', 'AWS', 'JavaScript']",3,0,2,Not Placed,60.49
+STU0306,Robert Davis,lwilliams@example.net,CSE,4,7.62,"['Machine Learning', 'Flask', 'React', 'Algorithms', 'JavaScript', 'AWS', 'SQL']",3,0,3,Not Placed,62.33
+STU0307,Andrea Oconnell,michael98@example.com,CIVIL,4,8.78,"['Machine Learning', 'JavaScript', 'Flask', 'AWS', 'TensorFlow']",3,0,4,Not Placed,63.71
+STU0308,Mr. Brian Carlson,hjordan@example.com,IT,3,6.91,"['Java', 'Algorithms', 'React', 'Machine Learning', 'JavaScript']",2,0,1,Not Placed,54.43
+STU0309,Ryan Carter,stacie38@example.net,ECE,3,8.05,"['Python', 'Java', 'Deep Learning', 'C++', 'Algorithms', 'Django', 'React']",2,0,4,Not Placed,58.05
+STU0310,Beth Potts,uowens@example.org,IT,4,7.3,"['Django', 'PyTorch', 'Deep Learning', 'Node.js', 'AWS', 'React']",2,0,0,Not Placed,51.19
+STU0311,Joseph Archer,daniel76@example.com,MECH,4,7.28,"['Java', 'React', 'Django', 'Docker', 'Flask', 'Python', 'Node.js']",1,1,2,Not Placed,57.13
+STU0312,Sara Brown,webbraymond@example.net,MECH,4,8.6,"['Deep Learning', 'Data Structures', 'Python']",2,0,4,Not Placed,61.4
+STU0313,Lisa Williams,dwalker@example.org,IT,3,8.33,"['Data Structures', 'AWS', 'Algorithms', 'Docker']",1,2,1,Placed,77.8
+STU0314,Mr. Michael Harper MD,morgandavis@example.net,CSE,4,8.31,"['Git', 'Python', 'Django']",3,1,0,Placed,82.25
+STU0315,Stacy Conner,shane24@example.org,ECE,4,8.81,"['TensorFlow', 'C++', 'Node.js', 'Flask', 'Machine Learning', 'Algorithms']",2,0,0,Not Placed,59.22
+STU0316,Brenda Contreras,edwardchung@example.org,CIVIL,3,7.52,"['Django', 'Machine Learning', 'Git']",3,1,4,Placed,76.08
+STU0317,Manuel Mullins,mitchell36@example.org,IT,3,8.18,"['Machine Learning', 'SQL', 'Docker']",1,2,3,Placed,75.73
+STU0318,Ronald Estes,brian89@example.com,MECH,4,7.19,"['Django', 'TensorFlow', 'Flask', 'Git']",2,1,3,Not Placed,67.26
+STU0319,Brett Ruiz,kallen@example.com,ECE,3,7.82,"['Django', 'JavaScript', 'Node.js', 'Machine Learning', 'Docker']",3,0,1,Not Placed,61.1
+STU0320,Katelyn Snow,james62@example.net,MECH,4,7.37,"['Data Structures', 'PyTorch', 'Git', 'Java', 'Flask', 'React']",1,1,2,Not Placed,58.48
+STU0321,Jason Russell,smithmatthew@example.com,IT,3,7.6,"['JavaScript', 'React', 'TensorFlow']",3,2,1,Placed,90.39
+STU0322,Shawn Smith,pottertimothy@example.net,MECH,4,8.1,"['SQL', 'JavaScript', 'Django', 'React', 'Node.js']",3,0,1,Not Placed,64.58
+STU0323,Stephanie Townsend,burnsbetty@example.org,CSE,3,6.68,"['Docker', 'Data Structures', 'Django']",1,1,0,Not Placed,54.73
+STU0324,Michael Collins,greid@example.net,MECH,3,9.59,"['Java', 'Django', 'SQL']",1,1,4,Not Placed,68.37
+STU0325,Michael Thompson,amartin@example.com,MECH,3,6.49,"['Flask', 'JavaScript', 'Python', 'Java', 'C++', 'PyTorch', 'Django']",1,0,0,Not Placed,38.98
+STU0326,Jessica West,linda23@example.org,CIVIL,4,6.29,"['Java', 'React', 'Git', 'Algorithms', 'AWS', 'Node.js']",2,0,1,Not Placed,52.14
+STU0327,Abigail Diaz,lisa67@example.net,IT,3,8.66,"['Node.js', 'React', 'Flask', 'SQL', 'Django']",1,0,2,Not Placed,47.63
+STU0328,Dalton Gonzalez,tobrien@example.org,ECE,3,8.29,"['Git', 'Algorithms', 'Java', 'Machine Learning', 'SQL', 'Node.js']",1,1,4,Not Placed,64.17
+STU0329,John Sparks,nicholashinton@example.net,MECH,4,8.12,"['Docker', 'AWS', 'Algorithms']",3,1,3,Placed,78.5
+STU0330,Mikayla Ramirez,youngjoshua@example.net,CSE,4,8.13,"['React', 'Python', 'PyTorch', 'TensorFlow', 'C++']",1,1,4,Not Placed,59.31
+STU0331,Derrick Gomez,stephaniewagner@example.com,IT,3,7.49,"['Django', 'React', 'C++', 'Algorithms', 'PyTorch']",1,1,1,Not Placed,57.35
+STU0332,Brad Franklin,jcontreras@example.com,MECH,3,6.6,"['Docker', 'AWS', 'React', 'JavaScript', 'C++', 'TensorFlow', 'Algorithms']",3,2,2,Placed,86.98
+STU0333,Joseph Powell,elliottrachel@example.com,CSE,3,7.58,"['SQL', 'Node.js', 'Algorithms', 'Flask', 'Deep Learning', 'JavaScript', 'Django']",1,0,4,Not Placed,43.73
+STU0334,Sarah Rivera,asimmons@example.com,ECE,3,6.82,"['Python', 'Machine Learning', 'Algorithms', 'Deep Learning']",2,2,2,Placed,83.04
+STU0335,Stephanie Morris,matthewparks@example.com,ECE,3,8.48,"['PyTorch', 'Java', 'Python', 'JavaScript']",3,2,4,Placed,96.4
+STU0336,Caitlin Brewer,dennishernandez@example.org,MECH,3,7.35,"['JavaScript', 'AWS', 'Docker', 'TensorFlow', 'Java']",2,1,1,Not Placed,68.21
+STU0337,Dawn Anthony,crystalcampbell@example.org,ECE,3,6.67,"['Algorithms', 'PyTorch', 'React', 'AWS', 'Flask', 'Data Structures']",3,1,3,Placed,72.7
+STU0338,Amber Morris,joshuamoore@example.org,CIVIL,3,7.18,"['TensorFlow', 'SQL', 'React', 'AWS', 'Python']",3,2,1,Placed,90.31
+STU0339,Nicholas Goodman,hendrixandrea@example.com,ECE,4,7.91,"['PyTorch', 'Django', 'C++', 'Data Structures', 'Machine Learning', 'JavaScript', 'React']",3,0,2,Not Placed,62.22
+STU0340,Kathy Simpson,alejandrohall@example.net,ECE,3,6.94,"['JavaScript', 'PyTorch', 'Data Structures', 'Python']",2,0,2,Not Placed,55.0
+STU0341,Matthew Smith,jasonortega@example.com,ECE,4,6.68,"['C++', 'Python', 'Java', 'Node.js', 'Django']",3,1,3,Placed,73.91
+STU0342,Tara Murphy,simpsonkimberly@example.net,ECE,3,7.74,"['AWS', 'Docker', 'C++', 'Git', 'Django', 'Machine Learning']",3,2,3,Placed,90.97
+STU0343,Kathleen Perez,tbuchanan@example.org,CSE,3,7.74,"['Java', 'TensorFlow', 'Python']",2,1,2,Placed,71.98
+STU0344,Heather Nelson,joshua11@example.net,IT,4,6.99,"['Docker', 'React', 'JavaScript', 'Flask']",1,1,0,Not Placed,55.22
+STU0345,David King,christinerangel@example.org,CIVIL,4,7.03,"['React', 'Git', 'Deep Learning', 'Python', 'Java', 'Algorithms']",1,0,2,Not Placed,43.62
+STU0346,Alan Smith,milleramy@example.com,ECE,3,7.73,"['Django', 'C++', 'Java', 'Node.js', 'TensorFlow']",3,1,2,Placed,75.73
+STU0347,Michael Marquez,nguyentara@example.org,IT,4,6.05,"['Git', 'JavaScript', 'TensorFlow']",3,2,1,Placed,86.21
+STU0348,Angel Mckee,curtisbrandon@example.org,CSE,4,6.09,"['Python', 'Node.js', 'React']",3,1,0,Placed,72.37
+STU0349,William Brown,kimberly90@example.net,IT,4,6.78,"['Docker', 'Algorithms', 'Machine Learning', 'Data Structures', 'PyTorch']",2,0,1,Not Placed,52.13
+STU0350,Sierra Williams,daniel42@example.org,CIVIL,4,7.29,"['Docker', 'AWS', 'React', 'Django', 'Python']",2,1,1,Not Placed,68.55
+STU0351,Victoria Ramos,kiarabarker@example.org,CIVIL,3,7.81,"['Java', 'SQL', 'C++', 'Deep Learning', 'PyTorch']",2,2,4,Placed,85.64
+STU0352,Gabrielle Morris,fgreen@example.net,CIVIL,3,8.98,"['Docker', 'Machine Learning', 'Git']",3,2,3,Placed,96.9
+STU0353,Justin Banks,villanuevagregory@example.org,IT,3,8.36,"['JavaScript', 'Docker', 'Java', 'Flask', 'TensorFlow']",3,2,0,Placed,93.23
+STU0354,Kimberly Graham,udickerson@example.net,CSE,4,7.34,"['React', 'Deep Learning', 'Node.js', 'Docker', 'C++', 'JavaScript']",1,1,1,Not Placed,56.36
+STU0355,Katherine Alexander,redwards@example.com,CIVIL,4,7.48,"['Flask', 'PyTorch', 'JavaScript', 'Java']",2,2,2,Placed,84.17
+STU0356,Joshua Knight,michael72@example.com,IT,3,6.5,"['Data Structures', 'Python', 'Git', 'Java', 'Node.js', 'JavaScript', 'Docker']",3,2,0,Placed,89.99
+STU0357,Nicole Davis,cynthia83@example.com,IT,4,7.48,"['C++', 'TensorFlow', 'AWS', 'Data Structures', 'Node.js', 'SQL', 'Git']",3,1,0,Placed,77.21
+STU0358,Craig Rodriguez,kelly21@example.org,CIVIL,3,7.21,"['Flask', 'Docker', 'SQL', 'TensorFlow']",3,2,3,Placed,88.35
+STU0359,Ethan Clark,silvashirley@example.com,MECH,4,7.82,"['Django', 'Java', 'Algorithms', 'Data Structures', 'SQL']",2,0,2,Not Placed,59.89
+STU0360,Tracy Wiggins,christine33@example.net,MECH,4,6.67,"['Algorithms', 'C++', 'Django', 'JavaScript', 'SQL']",3,1,3,Placed,75.09
+STU0361,Kimberly Haynes,albert83@example.org,MECH,3,8.02,"['JavaScript', 'Node.js', 'Data Structures', 'C++', 'Git', 'Machine Learning', 'AWS']",2,2,4,Placed,88.36
+STU0362,Terri Figueroa,harpersteven@example.org,CSE,3,9.03,"['JavaScript', 'TensorFlow', 'Docker', 'Deep Learning']",3,2,1,Placed,94.13
+STU0363,Laura Raymond,wigginsjeffrey@example.com,ECE,4,7.39,"['Java', 'Django', 'Deep Learning', 'Machine Learning']",1,1,2,Not Placed,55.31
+STU0364,Patricia Kelley,jasmine49@example.com,IT,4,7.9,"['Machine Learning', 'Docker', 'C++', 'PyTorch', 'Python', 'Algorithms']",2,1,1,Placed,71.61
+STU0365,Timothy Chavez,simssteven@example.org,CSE,4,8.19,"['Deep Learning', 'AWS', 'Machine Learning', 'JavaScript', 'Git', 'SQL']",3,2,0,Placed,94.26
+STU0366,Derek Oneill,ssantos@example.net,ECE,4,7.1,"['Java', 'React', 'Node.js', 'Git', 'C++', 'PyTorch']",1,2,3,Placed,71.9
+STU0367,Johnathan Ramirez,franklinnicole@example.net,ECE,4,7.72,"['Python', 'Deep Learning', 'Algorithms', 'Data Structures', 'JavaScript', 'PyTorch', 'Git']",3,0,4,Not Placed,64.04
+STU0368,Gina Hester,roberthansen@example.net,ECE,4,7.51,"['Flask', 'Git', 'Docker', 'Machine Learning', 'React']",2,1,2,Not Placed,69.45
+STU0369,Sharon Schmidt,ryan56@example.com,IT,4,7.6,"['Docker', 'C++', 'Python', 'Flask', 'PyTorch', 'React', 'Data Structures']",3,2,2,Placed,91.39
+STU0370,Kayla Snyder,donald15@example.net,MECH,4,6.73,"['Algorithms', 'JavaScript', 'PyTorch']",2,2,2,Placed,82.91
+STU0371,Kylie Salazar,susanbarrera@example.org,MECH,3,7.52,"['Node.js', 'SQL', 'Django', 'Data Structures', 'Python']",3,1,0,Placed,79.1
+STU0372,Tanner Rodriguez,brianmoreno@example.org,IT,3,8.0,"['TensorFlow', 'Flask', 'Git', 'Node.js', 'Data Structures', 'AWS']",1,2,2,Placed,74.99
+STU0373,Christopher Bennett,scottjohn@example.com,IT,3,8.95,"['Deep Learning', 'Algorithms', 'AWS', 'Flask']",2,0,2,Not Placed,59.3
+STU0374,Grace Doyle,wyattgerald@example.org,ECE,4,8.46,"['Algorithms', 'SQL', 'Flask']",3,2,0,Placed,97.84
+STU0375,Don Sanchez,sanchezdonna@example.org,MECH,4,9.65,"['AWS', 'Django', 'TensorFlow', 'Node.js']",2,1,3,Placed,75.61
+STU0376,Robyn Gutierrez,qmorales@example.net,IT,3,6.73,"['Algorithms', 'Java', 'JavaScript']",2,0,3,Not Placed,55.93
+STU0377,Jose Butler,roberto01@example.com,CIVIL,4,8.37,"['TensorFlow', 'Git', 'Java', 'Machine Learning', 'Data Structures', 'JavaScript', 'Docker']",1,1,1,Not Placed,62.35
+STU0378,April Hall,gcampbell@example.org,CSE,3,7.68,"['React', 'JavaScript', 'Algorithms', 'Deep Learning', 'PyTorch']",1,1,3,Not Placed,58.13
+STU0379,Heidi Allen,kennethmills@example.net,IT,4,9.69,"['Node.js', 'React', 'Machine Learning', 'Django', 'Docker']",1,0,3,Not Placed,49.96
+STU0380,Cheryl Adkins,sethharvey@example.net,MECH,3,6.69,"['Git', 'Algorithms', 'Docker', 'Python', 'Data Structures', 'Flask']",1,2,2,Placed,72.77
+STU0381,Robert Smith,dharrell@example.com,MECH,3,6.66,"['Node.js', 'Python', 'Machine Learning', 'PyTorch', 'AWS', 'C++', 'Docker']",3,1,0,Placed,71.36
+STU0382,Shawn Watts,camachotroy@example.com,CIVIL,4,6.9,"['Machine Learning', 'TensorFlow', 'React', 'Java', 'Git', 'Python']",2,1,3,Not Placed,68.6
+STU0383,Kevin Wu,heather56@example.net,CIVIL,3,5.38,"['PyTorch', 'Algorithms', 'AWS', 'Docker']",1,0,1,Not Placed,33.0
+STU0384,Tiffany Neal,msmith@example.org,CSE,4,6.97,"['SQL', 'Node.js', 'Python', 'TensorFlow']",3,0,0,Not Placed,60.4
+STU0385,Andrew Mcintosh,lisa34@example.com,CSE,4,6.74,"['Flask', 'Java', 'Machine Learning', 'PyTorch', 'Algorithms', 'Data Structures']",1,0,3,Not Placed,40.46
+STU0386,Antonio Vaughan,fbarber@example.org,CSE,4,7.65,"['C++', 'Flask', 'Algorithms', 'AWS', 'JavaScript', 'Deep Learning']",3,2,3,Placed,91.1
+STU0387,Janice Garcia,jenningsmichael@example.org,IT,3,7.84,"['Machine Learning', 'Flask', 'SQL']",2,0,2,Not Placed,56.37
+STU0388,Rachel Anderson,marymartinez@example.com,MECH,3,9.38,"['C++', 'Algorithms', 'Node.js']",3,0,2,Placed,70.5
+STU0389,Stacy Bush,morganyork@example.org,MECH,3,8.45,"['TensorFlow', 'React', 'Java', 'Flask', 'Django', 'C++']",3,1,0,Placed,78.3
+STU0390,Mr. Aaron Anderson,christinadavis@example.net,IT,3,6.92,"['JavaScript', 'C++', 'Algorithms']",1,0,0,Not Placed,43.69
+STU0391,Sara Williams,sherry02@example.com,ECE,3,6.6,"['Django', 'Data Structures', 'TensorFlow', 'SQL', 'Deep Learning']",1,0,2,Not Placed,38.81
+STU0392,Kent Pittman,robert22@example.net,ECE,3,7.99,"['PyTorch', 'Git', 'C++', 'Java', 'Machine Learning']",1,0,2,Not Placed,44.97
+STU0393,Joe Erickson,jonesjohn@example.org,CSE,4,6.18,"['Data Structures', 'Flask', 'JavaScript', 'React', 'Git']",2,0,3,Not Placed,52.12
+STU0394,Eric Austin,thomasgray@example.net,ECE,3,9.33,"['Flask', 'Docker', 'Algorithms', 'Machine Learning', 'Node.js', 'PyTorch']",1,0,1,Not Placed,48.83
+STU0395,Mr. Douglas Levy,richard18@example.net,CIVIL,4,8.68,"['Git', 'Algorithms', 'Data Structures']",1,2,4,Placed,83.72
+STU0396,Steven Wilson,karenfritz@example.org,CIVIL,3,7.03,"['SQL', 'Algorithms', 'Machine Learning']",1,1,0,Not Placed,59.12
+STU0397,Kathy Garcia,rogerscrystal@example.net,IT,3,5.79,"['PyTorch', 'Python', 'Django', 'Deep Learning', 'Git']",2,2,3,Placed,77.55
+STU0398,Alexandra Patel,brianbrown@example.com,CSE,3,8.85,"['Algorithms', 'AWS', 'Docker', 'JavaScript']",3,2,1,Placed,97.17
+STU0399,Robert Ayers,xwalter@example.net,MECH,3,7.39,"['Algorithms', 'Deep Learning', 'React', 'Java', 'Docker', 'Django', 'Machine Learning']",1,1,4,Not Placed,56.68
+STU0400,Larry Taylor,james72@example.net,CIVIL,4,8.74,"['Deep Learning', 'Docker', 'Machine Learning', 'Git']",1,0,4,Not Placed,46.45
+STU0401,John Adams,nmontgomery@example.org,CSE,3,5.91,"['JavaScript', 'Algorithms', 'Data Structures', 'React', 'Java', 'Django']",3,2,3,Placed,87.12
+STU0402,Dr. Monica Ryan,kkeller@example.net,IT,3,6.9,"['Java', 'Python', 'JavaScript', 'Docker', 'TensorFlow', 'Git']",3,1,3,Placed,75.1
+STU0403,Tina Baldwin,bishopwilliam@example.org,IT,4,7.51,"['AWS', 'Java', 'Django', 'Git', 'Algorithms']",2,2,2,Placed,86.82
+STU0404,Paul Johnson,tpena@example.net,IT,4,7.55,"['C++', 'Deep Learning', 'Django', 'Python', 'React', 'Git']",3,1,0,Placed,76.69
+STU0405,David Vincent,lynn92@example.com,CIVIL,3,7.05,"['React', 'Algorithms', 'SQL']",3,2,2,Placed,93.2
+STU0406,Brianna Rogers,kellymark@example.com,MECH,3,8.12,"['Node.js', 'Deep Learning', 'C++', 'Data Structures', 'Git', 'Machine Learning', 'Algorithms']",2,0,3,Not Placed,58.78
+STU0407,Darren Sanchez,deborah08@example.com,IT,3,6.43,"['C++', 'Data Structures', 'Machine Learning']",3,2,3,Placed,87.73
+STU0408,Marc Wood,kimberlyhall@example.net,IT,3,7.36,"['Machine Learning', 'Java', 'Git']",3,1,4,Placed,77.43
+STU0409,John Williams,floresnicholas@example.net,MECH,4,7.62,"['SQL', 'C++', 'Docker', 'PyTorch']",3,2,3,Placed,90.73
+STU0410,Monica Taylor,bdelgado@example.org,IT,4,8.01,"['Django', 'Flask', 'Docker', 'React', 'SQL', 'Deep Learning', 'JavaScript']",1,1,4,Not Placed,59.2
+STU0411,Edwin Torres,jeffreypayne@example.com,MECH,3,8.21,"['Deep Learning', 'Node.js', 'Machine Learning', 'C++', 'TensorFlow']",3,1,1,Placed,75.85
+STU0412,Janet Hodge,danielhendricks@example.org,CIVIL,4,6.38,"['Deep Learning', 'PyTorch', 'C++', 'Docker', 'React', 'Flask', 'Django']",3,2,3,Placed,83.5
+STU0413,Micheal Johnson,michaelbarnes@example.org,CSE,3,5.97,"['Machine Learning', 'C++', 'Python']",2,0,1,Not Placed,49.86
+STU0414,Holly Armstrong,brandon99@example.com,MECH,3,8.78,"['React', 'TensorFlow', 'Flask', 'JavaScript', 'Git']",1,2,4,Placed,78.11
+STU0415,Ethan Hayes,lcampbell@example.com,IT,3,7.83,"['AWS', 'Data Structures', 'C++']",3,2,4,Placed,93.33
+STU0416,Lisa Mckinney,marissa42@example.com,CIVIL,4,6.75,"['Django', 'Machine Learning', 'TensorFlow', 'AWS', 'PyTorch', 'Python']",2,1,4,Not Placed,64.51
+STU0417,Justin Beard,dmorris@example.net,ECE,4,9.05,"['Python', 'Flask', 'Node.js']",3,1,4,Placed,83.2
+STU0418,Matthew Young,hbates@example.net,IT,3,7.62,"['Node.js', 'Deep Learning', 'TensorFlow', 'Django', 'JavaScript', 'PyTorch', 'Java']",1,0,3,Not Placed,41.32
+STU0419,Briana Wright MD,elee@example.net,IT,4,8.68,"['Git', 'Flask', 'Machine Learning']",1,0,0,Not Placed,47.72
+STU0420,Matthew Taylor,heather88@example.com,IT,4,7.57,"['Data Structures', 'SQL', 'Java', 'JavaScript', 'React']",3,0,3,Not Placed,64.87
+STU0421,Justin Anderson,orussell@example.org,IT,3,9.56,"['Deep Learning', 'AWS', 'JavaScript', 'Docker', 'Machine Learning', 'React', 'Flask']",1,0,4,Not Placed,49.1
+STU0422,Barbara Beltran,huffjulia@example.net,MECH,4,9.26,"['Git', 'Docker', 'JavaScript', 'React']",1,0,2,Not Placed,51.52
+STU0423,Penny Williams,tamarahernandez@example.org,CSE,4,7.25,"['Node.js', 'Machine Learning', 'Algorithms', 'Flask', 'Git']",3,0,3,Not Placed,61.2
+STU0424,Lori Stewart,eric50@example.com,MECH,4,8.47,"['Django', 'Java', 'PyTorch', 'Node.js']",1,1,0,Not Placed,60.39
+STU0425,Robert Dixon II,keith36@example.org,IT,3,8.15,"['AWS', 'Machine Learning', 'Data Structures', 'Django', 'Python', 'SQL', 'PyTorch']",1,1,0,Not Placed,61.01
+STU0426,Mr. James Lopez DVM,annettebaker@example.com,ECE,4,8.87,"['Deep Learning', 'Python', 'JavaScript', 'C++']",3,2,0,Placed,97.22
+STU0427,Jacob Mitchell,taylor54@example.net,CSE,4,6.54,"['Deep Learning', 'Git', 'JavaScript', 'AWS']",3,0,2,Not Placed,57.14
+STU0428,Sherri Juarez,jpatterson@example.net,IT,3,8.19,"['JavaScript', 'Deep Learning', 'Java']",1,1,4,Not Placed,60.74
+STU0429,Lisa Oconnor,lori40@example.com,CIVIL,4,8.56,"['Flask', 'Git', 'Docker', 'Django']",3,1,0,Placed,79.48
+STU0430,Joseph Murphy,tracywalters@example.net,CSE,4,5.74,"['C++', 'Python', 'JavaScript', 'Docker', 'AWS', 'TensorFlow']",1,2,4,Not Placed,65.47
+STU0431,Kelly Welch,joy55@example.net,CIVIL,4,6.32,"['TensorFlow', 'Deep Learning', 'JavaScript']",2,1,0,Not Placed,62.27
+STU0432,Jason Wallace,jessicamarshall@example.net,ECE,4,5.46,"['React', 'Django', 'SQL', 'AWS', 'Node.js', 'Docker']",3,1,2,Not Placed,67.34
+STU0433,Anthony Levine,francis21@example.com,IT,4,7.23,"['Deep Learning', 'SQL', 'C++']",1,0,4,Not Placed,41.92
+STU0434,Carl Odom,lindseycharles@example.org,IT,3,8.22,"['JavaScript', 'TensorFlow', 'Node.js', 'AWS', 'Data Structures', 'Git', 'React']",1,1,1,Not Placed,61.73
+STU0435,Gregory Brooks,ashleekane@example.net,IT,3,9.0,"['Django', 'Flask', 'Node.js', 'Java']",1,2,4,Placed,78.26
+STU0436,Donald Allen,nicole13@example.com,IT,4,7.57,"['Deep Learning', 'JavaScript', 'TensorFlow', 'PyTorch', 'Java', 'SQL']",1,0,2,Not Placed,42.3
+STU0437,Xavier Davis,richard79@example.com,MECH,4,9.13,"['SQL', 'Django', 'C++', 'Deep Learning', 'TensorFlow']",1,0,3,Not Placed,47.71
+STU0438,Darrell Gay,megan63@example.com,CSE,4,6.12,"['TensorFlow', 'SQL', 'AWS', 'Docker', 'React']",2,0,1,Not Placed,48.28
+STU0439,Ashley Todd,holtangela@example.net,MECH,4,5.8,"['Git', 'Flask', 'AWS', 'JavaScript']",3,2,3,Placed,84.94
+STU0440,Richard Mccall IV,jamiemorris@example.com,CSE,4,7.44,"['AWS', 'TensorFlow', 'Algorithms', 'Flask', 'Java', 'JavaScript']",3,2,1,Placed,90.78
+STU0441,Alexis Martinez,lorettatodd@example.net,IT,4,7.88,"['Node.js', 'Flask', 'JavaScript', 'AWS', 'Java', 'Python', 'Machine Learning']",3,0,4,Not Placed,62.96
+STU0442,Kathryn Johnson,matthewmason@example.net,CIVIL,3,7.47,"['Java', 'Flask', 'Algorithms', 'PyTorch']",1,1,4,Not Placed,57.87
+STU0443,Michael Hancock,dwayne79@example.org,ECE,3,5.43,"['SQL', 'Data Structures', 'JavaScript', 'Node.js', 'React']",3,0,4,Not Placed,55.73
+STU0444,Stephanie Wilson,toni91@example.org,ECE,4,7.41,"['Data Structures', 'React', 'Machine Learning', 'TensorFlow']",3,2,2,Placed,89.89
+STU0445,Bob Maxwell,trankathleen@example.com,MECH,3,6.2,"['Django', 'Algorithms', 'Deep Learning']",1,1,0,Not Placed,51.78
+STU0446,Joshua Martinez,davisronnie@example.org,CSE,4,8.17,"['Machine Learning', 'AWS', 'Docker', 'Django']",2,0,0,Not Placed,54.68
+STU0447,Steve Hendrix,imaxwell@example.org,CSE,4,7.87,"['Flask', 'Deep Learning', 'React', 'Node.js', 'PyTorch', 'Data Structures', 'Algorithms']",3,2,3,Placed,92.04
+STU0448,Nicole Velazquez,holly66@example.com,CIVIL,3,6.56,"['Machine Learning', 'Docker', 'AWS', 'Git']",2,1,4,Not Placed,65.49
+STU0449,Michael Bond,samanthashaw@example.org,MECH,3,6.99,"['Data Structures', 'React', 'Django', 'Java']",3,2,1,Placed,90.44
+STU0450,Ronald Harris,hamiltonjames@example.org,MECH,3,6.44,"['React', 'AWS', 'C++', 'PyTorch']",1,1,3,Not Placed,51.51
+STU0451,Kayla Miles,kevincollins@example.com,CSE,3,7.44,"['Algorithms', 'Node.js', 'React', 'PyTorch', 'Git', 'Machine Learning']",1,0,4,Not Placed,43.25
+STU0452,Katherine Nelson,garzaheather@example.net,ECE,4,8.46,"['React', 'SQL', 'Java', 'Data Structures', 'TensorFlow', 'JavaScript', 'Python']",1,1,4,Not Placed,64.39
+STU0453,Holly Hunter,jfuller@example.com,ECE,4,6.51,"['Python', 'TensorFlow', 'JavaScript', 'C++', 'Django', 'Machine Learning', 'Git']",2,0,4,Not Placed,51.49
+STU0454,Michael Calderon,harperchristopher@example.org,MECH,4,8.0,"['React', 'Machine Learning', 'Flask', 'JavaScript']",3,2,4,Placed,92.27
+STU0455,Cynthia Foster,jocelynnichols@example.org,IT,4,6.97,"['JavaScript', 'Django', 'Docker', 'Node.js', 'Deep Learning', 'Java', 'Python']",1,2,1,Placed,70.88
+STU0456,Philip Brown,rogersmichelle@example.org,CSE,3,6.71,"['C++', 'React', 'Algorithms', 'Data Structures', 'TensorFlow', 'Git', 'Python']",3,2,3,Placed,90.4
+STU0457,Kim Reilly,ashleymcdonald@example.org,CSE,4,7.39,"['Deep Learning', 'Python', 'Git', 'Flask']",2,1,1,Placed,70.32
+STU0458,Dan Moore,ojones@example.com,CSE,4,6.46,"['Docker', 'AWS', 'C++', 'Node.js', 'JavaScript', 'SQL']",2,0,4,Not Placed,51.36
+STU0459,Heather Thomas,sanchezjonathan@example.org,CSE,3,6.95,"['Git', 'Flask', 'Node.js', 'Python', 'AWS', 'Deep Learning', 'Data Structures']",3,2,3,Placed,89.64
+STU0460,Scott Galvan,xmullins@example.net,IT,4,6.3,"['PyTorch', 'Git', 'AWS', 'Java']",1,1,2,Not Placed,53.21
+STU0461,William Vazquez,ashleycobb@example.net,IT,4,9.46,"['Git', 'AWS', 'Flask', 'PyTorch', 'Node.js', 'Docker', 'C++']",2,2,1,Placed,91.57
+STU0462,Jeanette Jones,millerashley@example.org,CIVIL,3,7.54,"['Deep Learning', 'Algorithms', 'Flask', 'SQL', 'TensorFlow']",2,2,0,Placed,84.54
+STU0463,Sarah Hernandez,hwatson@example.net,MECH,3,6.8,"['Data Structures', 'React', 'C++', 'Algorithms']",3,1,1,Placed,76.2
+STU0464,Molly White,bridgetreed@example.net,MECH,3,7.71,"['Python', 'JavaScript', 'SQL', 'Django', 'TensorFlow', 'Node.js']",1,0,2,Not Placed,44.86
+STU0465,John Payne,stephen80@example.com,IT,4,7.39,"['Java', 'Docker', 'Machine Learning']",3,2,4,Placed,89.55
+STU0466,Kimberly Alvarado,kellybridges@example.com,IT,4,7.28,"['React', 'Algorithms', 'Data Structures']",1,0,1,Not Placed,46.12
+STU0467,Miss Sheila Schultz,qpotts@example.org,CSE,4,8.11,"['Machine Learning', 'Deep Learning', 'Django']",3,0,1,Not Placed,59.46
+STU0468,Edward Caldwell,ashleymunoz@example.com,CIVIL,4,8.26,"['React', 'JavaScript', 'Flask']",2,1,4,Placed,73.03
+STU0469,Candace Murphy,dustin95@example.org,MECH,4,6.97,"['Machine Learning', 'Python', 'JavaScript', 'Data Structures']",1,2,2,Placed,73.88
+STU0470,Greg Scott,karla04@example.org,MECH,3,6.92,"['Django', 'Node.js', 'Data Structures', 'Algorithms', 'Machine Learning']",3,0,3,Not Placed,59.9
+STU0471,Cory Bell,joseph96@example.com,IT,4,7.22,"['C++', 'JavaScript', 'TensorFlow', 'React', 'Java', 'Docker', 'Flask']",2,2,3,Placed,83.04
+STU0472,Mrs. Cynthia Simon,michaelthompson@example.com,CSE,4,5.2,"['Algorithms', 'Django', 'PyTorch', 'Docker', 'Machine Learning', 'Deep Learning']",2,2,0,Placed,73.29
+STU0473,James Lee,glee@example.net,CIVIL,4,5.98,"['JavaScript', 'Docker', 'Django', 'PyTorch', 'AWS']",1,1,4,Not Placed,49.54
+STU0474,William Velasquez,martinezisaac@example.net,CSE,3,8.87,"['Python', 'Flask', 'Django', 'SQL', 'Java', 'Node.js', 'PyTorch']",3,1,3,Placed,81.9
+STU0475,Julie Parker,avalenzuela@example.com,CIVIL,3,9.14,"['AWS', 'Node.js', 'Flask', 'JavaScript', 'Deep Learning']",3,0,1,Not Placed,65.78
+STU0476,Gregory Acosta,jackie08@example.com,MECH,3,7.25,"['Flask', 'Node.js', 'Django', 'C++']",1,2,0,Placed,70.5
+STU0477,Kimberly Smith,alexandersmith@example.org,CIVIL,4,8.08,"['JavaScript', 'Algorithms', 'Python']",3,0,4,Not Placed,68.31
+STU0478,Samantha Arellano,sharondennis@example.com,CIVIL,3,7.81,"['Algorithms', 'Flask', 'Deep Learning', 'JavaScript', 'Docker']",3,1,4,Placed,76.65
+STU0479,Keith Morris,carrilloanthony@example.net,IT,4,10.0,"['Java', 'Machine Learning', 'Git', 'Django']",3,0,3,Placed,71.75
+STU0480,Amanda Graham,jhicks@example.com,CSE,3,8.62,"['Data Structures', 'C++', 'Deep Learning', 'React']",3,0,3,Not Placed,65.48
+STU0481,Samantha Walsh,selenaarroyo@example.net,ECE,4,7.37,"['C++', 'PyTorch', 'AWS', 'TensorFlow', 'Git', 'SQL', 'JavaScript']",3,1,3,Placed,75.49
+STU0482,Pamela Norris,barbara98@example.com,MECH,4,6.54,"['PyTorch', 'AWS', 'React', 'Django', 'Node.js', 'C++', 'Git']",3,1,2,Placed,71.32
+STU0483,Haley Taylor,sarah42@example.net,IT,4,5.89,"['React', 'SQL', 'Django', 'Git', 'Java', 'AWS']",2,0,3,Not Placed,50.07
+STU0484,Lisa Solis,craigjohnson@example.org,CIVIL,4,7.7,"['SQL', 'Deep Learning', 'Algorithms', 'Docker']",1,0,1,Not Placed,44.56
+STU0485,Andrew Bowman,dcannon@example.net,CSE,3,6.74,"['Deep Learning', 'PyTorch', 'Algorithms', 'SQL', 'Data Structures', 'Flask', 'TensorFlow']",1,1,0,Not Placed,54.55
+STU0486,Brianna Martin,fitzgeraldsean@example.net,MECH,4,6.08,"['Flask', 'Algorithms', 'C++', 'Django']",3,1,2,Placed,70.31
+STU0487,Connie Nguyen,gail16@example.com,ECE,3,6.85,"['Deep Learning', 'Flask', 'AWS', 'Python', 'Node.js', 'Java', 'React']",3,2,2,Placed,87.99
+STU0488,Alexander Bush,tammycopeland@example.org,CIVIL,4,6.42,"['PyTorch', 'Machine Learning', 'Algorithms', 'Docker', 'AWS']",2,0,3,Not Placed,48.87
+STU0489,Matthew Smith,josephdorsey@example.com,CIVIL,3,9.19,"['React', 'PyTorch', 'Git', 'Machine Learning']",3,2,0,Placed,97.0
+STU0490,Brandy Khan,egriffith@example.org,MECH,4,8.38,"['PyTorch', 'Django', 'Deep Learning', 'React']",3,1,2,Placed,75.78
+STU0491,Jake Graham,vargaskeith@example.com,ECE,4,7.49,"['AWS', 'Machine Learning', 'Data Structures', 'Node.js', 'JavaScript', 'Git']",1,0,0,Not Placed,44.47
+STU0492,Steve Melendez,phillipwhite@example.net,IT,3,8.98,"['React', 'Docker', 'C++', 'Java']",1,1,0,Not Placed,63.92
+STU0493,Colton Lowe,jasonfernandez@example.net,CIVIL,4,7.58,"['Machine Learning', 'JavaScript', 'C++', 'SQL', 'TensorFlow', 'Deep Learning']",1,2,1,Placed,72.31
+STU0494,Christopher Patel,garzabrandy@example.org,CSE,3,6.64,"['TensorFlow', 'Data Structures', 'SQL', 'JavaScript']",3,0,2,Not Placed,59.8
+STU0495,Lisa Wilson,benjaminbass@example.org,IT,3,9.02,"['Algorithms', 'Data Structures', 'Flask', 'Deep Learning', 'Django']",1,2,4,Placed,79.09
+STU0496,Amy Paul,kenneth76@example.com,CIVIL,4,8.04,"['Data Structures', 'Git', 'TensorFlow', 'Deep Learning', 'React', 'Django', 'Flask']",1,0,2,Not Placed,44.3
+STU0497,David Ortega,jessica46@example.net,MECH,4,6.46,"['Flask', 'SQL', 'TensorFlow', 'Python', 'Data Structures', 'Deep Learning']",1,1,4,Not Placed,54.35
+STU0498,Sandra Aguilar,cfritz@example.org,MECH,3,7.31,"['Algorithms', 'Deep Learning', 'TensorFlow']",1,1,0,Not Placed,55.24
+STU0499,Ryan Black,graycarolyn@example.org,CIVIL,4,6.62,"['AWS', 'Node.js', 'Git', 'Data Structures', 'Flask', 'Machine Learning', 'Docker']",1,0,1,Not Placed,39.5
+STU0500,David Steele,wrodriguez@example.com,MECH,4,6.12,"['JavaScript', 'Git', 'Django', 'Flask', 'Docker']",3,2,4,Placed,85.47

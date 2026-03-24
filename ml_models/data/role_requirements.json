@@ -1,0 +1,45 @@
+{
+  "Software Developer": [
+    "Python",
+    "Java",
+    "JavaScript",
+    "Data Structures",
+    "Algorithms",
+    "Git",
+    "SQL"
+  ],
+  "Data Scientist": [
+    "Python",
+    "SQL",
+    "Machine Learning",
+    "Statistics",
+    "TensorFlow"
+  ],
+  "Frontend Developer": [
+    "JavaScript",
+    "React",
+    "HTML/CSS",
+    "Git"
+  ],
+  "Backend Developer": [
+    "Python",
+    "Java",
+    "Node.js",
+    "SQL",
+    "MongoDB"
+  ],
+  "DevOps Engineer": [
+    "AWS",
+    "Docker",
+    "Kubernetes",
+    "Linux",
+    "Python"
+  ],
+  "ML Engineer": [
+    "Python",
+    "TensorFlow",
+    "PyTorch",
+    "Machine Learning",
+    "SQL"
+  ]
+}

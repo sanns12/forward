@@ -1,0 +1,79 @@
+{
+  "Software Developer": [
+    "Python",
+    "Java",
+    "JavaScript",
+    "Data Structures",
+    "Algorithms",
+    "Git",
+    "SQL"
+  ],
+  "Data Scientist": [
+    "Python",
+    "SQL",
+    "Machine Learning",
+    "Statistics",
+    "TensorFlow",
+    "Data Visualization"
+  ],
+  "Frontend Developer": [
+    "JavaScript",
+    "React",
+    "HTML/CSS",
+    "Git",
+    "UI/UX Basics"
+  ],
+  "Backend Developer": [
+    "Python",
+    "Java",
+    "Node.js",
+    "SQL",
+    "MongoDB",
+    "REST APIs"
+  ],
+  "DevOps Engineer": [
+    "AWS",
+    "Docker",
+    "Kubernetes",
+    "Linux",
+    "Python",
+    "CI/CD"
+  ],
+  "ML Engineer": [
+    "Python",
+    "TensorFlow",
+    "PyTorch",
+    "Machine Learning",
+    "SQL",
+    "Docker"
+  ],
+  "Data Analyst": [
+    "Python",
+    "SQL",
+    "Statistics",
+    "Excel",
+    "Data Visualization"
+  ],
+  "Full Stack Developer": [
+    "JavaScript",
+    "React",
+    "Node.js",
+    "Python",
+    "SQL",
+    "Git"
+  ],
+  "Cloud Architect": [
+    "AWS",
+    "Azure",
+    "Docker",
+    "Kubernetes",
+    "Linux",
+    "Python"
+  ],
+  "Mobile Developer": [
+    "Java",
+    "Kotlin",
+    "Swift",
+    "React Native"
+  ]
+}
